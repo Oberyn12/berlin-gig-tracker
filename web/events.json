@@ -3,656 +3,6 @@
     "venue": "ZigZag",
     "venue_slug": "zigzag",
     "venue_tag": "jazz",
-    "date": "2026-11-13",
-    "time": null,
-    "title": "Golden Voices: Sinatra, Sammy Davis Jr., Tony Bennett & Beyond",
-    "description": "(Jazz)Große Stimmen, zeitlose Songs und die Magie des Vocal Jazz:Atrin MadaniundMartina Bartabringen den Geist vonFrank Sinatra,Sammy Davis Jr. undTony Bennettauf die Zig Zag Bühne – elegant, swingend und voller Emotion.",
-    "url": "https://www.zigzag-jazzclub.berlin/program-mai/goldenv",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
-  },
-  {
-    "venue": "ZigZag",
-    "venue_slug": "zigzag",
-    "venue_tag": "jazz",
-    "date": "2026-11-14",
-    "time": null,
-    "title": "The Jazz Crusaders and Beyond",
-    "description": "(Jazz)Fuasiund sein Crusaders-Projekt bringen erneut erstklassigen Groove- und Straight-Ahead-Jazz in den ZigZag!",
-    "url": "https://www.zigzag-jazzclub.berlin/program-mai/asdwwww",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
-  },
-  {
-    "venue": "Huxley Neue Welt",
-    "venue_slug": "huxley",
-    "venue_tag": "live",
-    "date": "2026-11-15",
-    "time": "19:30",
-    "title": "Hatebreed x Life Of Agony",
-    "description": null,
-    "url": "https://huxleysneuewelt.de/event/2026-11-15-hatebreed-x-life-of-agony",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
-  },
-  {
-    "venue": "Gretchen",
-    "venue_slug": "gretchen",
-    "venue_tag": "electronic",
-    "date": "2026-11-15",
-    "time": "19:30",
-    "title": "LEENALCHI // CANCELLED",
-    "description": null,
-    "url": "https://www.gretchen-club.de/detail.php?id=3456",
-    "image_url": "https://www.gretchen-club.de/bilder_upload/69e7356d646eb_261115_Leenalchi_by-Swan Studio.jpg",
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
-  },
-  {
-    "venue": "B-Flat",
-    "venue_slug": "bflat",
-    "venue_tag": "jazz",
-    "date": "2026-11-15",
-    "time": "21:00",
-    "title": "June Yun & Arseny Rykov: Raw Sketches (of a Musician’s Mind)",
-    "description": null,
-    "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
-  },
-  {
-    "venue": "ZigZag",
-    "venue_slug": "zigzag",
-    "venue_tag": "jazz",
-    "date": "2026-11-15",
-    "time": null,
-    "title": "Jeremy Pelt Quintet",
-    "description": "(Jazz)Ein Must-See für alle Fans der modernen Jazztrompete:Jeremy Peltist ein Garant für mitreißenden Modern Jazz von internationalem Format!",
-    "url": "https://www.zigzag-jazzclub.berlin/program-mai/yourpeltness",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
-  },
-  {
-    "venue": "Donau115",
-    "venue_slug": "donau115",
-    "venue_tag": "bar",
-    "date": "2026-11-15",
-    "time": null,
-    "title": "Noé Tavelli Double Drums Quartet",
-    "description": "Noé Tavelli Double Drums Quartet's forward-thinking music blends acoustic and electronic treatments. Drawing its inspiration from the improvised sound of modern jazz and the tradition of sacred cuban batas drums, it creates a universe in which each of the four voices are in constant dialogue.\n\n« A combination of two major figures from the New York scene and two Swiss talents, of acoustic and electronic instruments, of jazz and bembé traditions, of composition and improvisation. » (Michael Roelli, Jazz au Peuple festival, CH)",
-    "url": "https://www.facebook.com/noetavellimusic/#",
-    "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1789328848/ms1yubx5jbwfpskv0lym.jpg",
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
-  },
-  {
-    "venue": "Huxley Neue Welt",
-    "venue_slug": "huxley",
-    "venue_tag": "live",
-    "date": "2026-11-16",
-    "time": "20:00",
-    "title": "JESSIE WARE",
-    "description": null,
-    "url": "https://huxleysneuewelt.de/event/2026-11-16-jessie-ware",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
-  },
-  {
-    "venue": "Gretchen",
-    "venue_slug": "gretchen",
-    "venue_tag": "electronic",
-    "date": "2026-11-16",
-    "time": "20:00",
-    "title": "L'Oreille en friche presents: MARTHE X PILANI BUBU",
-    "description": null,
-    "url": "https://www.gretchen-club.de/detail.php?id=3592",
-    "image_url": "https://www.gretchen-club.de/bilder_upload/6a9eb5e50f31e_261116_Marthe x Pilani Bubu copy.jpg",
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
-  },
-  {
-    "venue": "Schokoladen",
-    "venue_slug": "schokoladen",
-    "venue_tag": "live",
-    "date": "2026-11-16",
-    "time": "20:00",
-    "title": "I Love You Honey Bunny (indie-rock, cz) + ILA (alternative/indie, be)",
-    "description": null,
-    "url": "https://vvk.link/4cxibqo",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.875777+00:00"
-  },
-  {
-    "venue": "A-trane",
-    "venue_slug": "atrane",
-    "venue_tag": "jazz",
-    "date": "2026-11-16",
-    "time": "20:30",
-    "title": "A-TRANE PRÄSENTIERT: ANDREAS SCHMIDT & FRIENDS HEUTE MIT:",
-    "description": null,
-    "url": "https://a-trane.de/Events-Directory/a-trane-praesentiertandreas-schmidt-friendsheute-mit-172/",
-    "image_url": null,
-    "price": "Free",
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
-  },
-  {
-    "venue": "ZigZag",
-    "venue_slug": "zigzag",
-    "venue_tag": "jazz",
-    "date": "2026-11-16",
-    "time": null,
-    "title": "Johannes Enders Quartet",
-    "description": "(Jazz)Eine absolute Spitzenbesetzung! Für sein neues Projekt„Phantom Happiness“versammeltJohannes Endersein internationales Quartett, das kaum hochkarätiger besetzt sein könnte.",
-    "url": "https://www.zigzag-jazzclub.berlin/program-mai/johendsqu",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
-  },
-  {
-    "venue": "Gretchen",
-    "venue_slug": "gretchen",
-    "venue_tag": "electronic",
-    "date": "2026-11-17",
-    "time": "19:30",
-    "title": "SOLOMON FOX // CANCELLED",
-    "description": null,
-    "url": "https://www.gretchen-club.de/detail.php?id=3482",
-    "image_url": "https://www.gretchen-club.de/bilder_upload/69e0cade39e8f_261117_SolomonFox_by-Demarquis McDaniels.jpg",
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
-  },
-  {
-    "venue": "A-trane",
-    "venue_slug": "atrane",
-    "venue_tag": "jazz",
-    "date": "2026-11-17",
-    "time": "20:30",
-    "title": "LETZTEN PLÄTZE AN DER BAR-LAST SEATS LEFT AT THE BAR A-TRANE PRÄSENTIERT: Shuteen Erdenebaatar Quartet «Bright Folk» Album Release Concert Feat: Jakob Manz-Nils Kugelmann-Sebastian Wolfgruber",
-    "description": null,
-    "url": "https://a-trane.de/Events-Directory/a-trane-praesentiertshuteen-erdenebaatar-quartetbright-folkalbum-release-concertfeat-jakob-manz-nils-kugelmann-sebastian-wolfgruber/",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
-  },
-  {
-    "venue": "B-Flat",
-    "venue_slug": "bflat",
-    "venue_tag": "jazz",
-    "date": "2026-11-17",
-    "time": "21:00",
-    "title": "open excess: feat Anna Reizbikh & Peter Ehwald",
-    "description": null,
-    "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
-  },
-  {
-    "venue": "ZigZag",
-    "venue_slug": "zigzag",
-    "venue_tag": "jazz",
-    "date": "2026-11-17",
-    "time": null,
-    "title": "ZIG ZAG HALL: Ambrose Akinmusire Quintet",
-    "description": "(Jazz)Genresprengend, wegweisend, innovativ:Ambrose Akinmusireist aus der Spitze der heutigen Jazzwelt wohl kaum mehr wegzudenken!",
-    "url": "https://www.zigzag-jazzclub.berlin/program-mai/ambrose5",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
-  },
-  {
-    "venue": "ZigZag",
-    "venue_slug": "zigzag",
-    "venue_tag": "jazz",
-    "date": "2026-11-17",
-    "time": null,
-    "title": "THE ZIG ZAG JAZZED UP JAM SESSION",
-    "description": "(Jazz / Funk / Groove / Swing)Durchgehend Live Musik genießen. Ein spannender Abend, an dem viele bekannte und weniger bekannte Musiker zusammen musizieren! Hippest Session in town!",
-    "url": "https://www.zigzag-jazzclub.berlin/program-mai/bwnarwjfpss3x6p-c38nm-ntfs4-hcxx7-95y6w-nh5lr-4269t-kx4n4-mc76a",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
-  },
-  {
-    "venue": "Donau115",
-    "venue_slug": "donau115",
-    "venue_tag": "bar",
-    "date": "2026-11-17",
-    "time": null,
-    "title": "Two-Song Tuesday (MUSIC STARTS 20:00)",
-    "description": "/////// TWO-SONG TUESDAY ///////\n[sign up 19:30 // start 20:00]\nCALLING ALL SONGWRITERS, COMPOSERS, INSTRUMENTALISTS, POETS, WRITERS, STORYTELLERS, SYNTH WIZARDS, BAGPIPE SAVANTS, BROKEN HEARTS, TAP DANCERS, POLE DANCERS, MIND MELDERS, RACE CAR DRIVERS, AND AGNOSTIC SAINTS!\nDo you have new solo/duo/small group material to present? Join us for Donau115's regular open stage series, Two-Song Tuesday.\nSign-up: 19:30\nSet 1: 20:00\nSet 2: 21:15\nSet 3: 22:15\n\"The Same Procedure as Every Week, James.\"\n- The random-order setlists appear at 19:45 at http://donau115.de\n- First come, first booked, randomly-assigned slot, 15 slots per night + an overflow maybe list that we rarely get to.\n- The bar staff tell you how to sign up, starting at 7.30pm. It is usually a link to an online sign-up form.\n- Your set may include TWO SONGS or last TEN MINUTES, WHICHEVER IS SHORTER (e.g. two seven-minute songs = NO, three three-minute songs = NO).\n- NO SOUNDCHECKS. Be ready. Slip on, blow minds, slip off. Setup is 90 seconds.\n- Sets are no longer than 10 minutes. THERE IS A STOPWATCH TO ENSURE THIS. If your set goes beyond 10 minutes, the stopwatch goes off in the middle of your song. (The alarm sound is in the key of C#, FYI, so modulate to that key for a smooth overtime ending.)\n- For the love of God, DO NOT PLAY THE SAME SONG OVER AND OVER EVERY WEEK. THIS IS BORING. TRY NEW THINGS. WE ADORE YOU. TAKE RISKS! ❤ ❤ ❤\n- Out of respect for our neighbours:\n--- you may NOT use loud percussion or send loud bass-heavy signals into the PA.\n--- you may NOT bring your own amp\n--- you are welcome to use the following itwms from our backline: piano, two generic vocal microphones, and a guitar cable directly into our PA.\n--- DON'T COUNT ON US HAVING ANYTHING OTHER THAN THE FEW THINGS LISTED ABOVE. COME PREPARED.\nFurther questions?\ninfo@donau115.de",
-    "url": "https://www.facebook.com/photo/?fbid=1629237932542727&set=gm.1532792951738317",
-    "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1778233284/vz0nltxbobcm6vshwa3a.jpg",
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
-  },
-  {
-    "venue": "Gretchen",
-    "venue_slug": "gretchen",
-    "venue_tag": "electronic",
-    "date": "2026-11-18",
-    "time": "19:30",
-    "title": "SML",
-    "description": null,
-    "url": "https://www.gretchen-club.de/detail.php?id=3516",
-    "image_url": "https://www.gretchen-club.de/bilder_upload/6a0ad8b3c7ffc_261118_SML_by-Charlie Weinmann_t4g.jpg",
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
-  },
-  {
-    "venue": "Schokoladen",
-    "venue_slug": "schokoladen",
-    "venue_tag": "live",
-    "date": "2026-11-18",
-    "time": "20:00",
-    "title": "7ebra (indie-pop, swe) + Joy Wellboy (indie/electronia, swe)",
-    "description": null,
-    "url": "https://vvk.link/4gtf6wg",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.875777+00:00"
-  },
-  {
-    "venue": "Sowieso",
-    "venue_slug": "sowieso",
-    "venue_tag": "jazz",
-    "date": "2026-11-18",
-    "time": "20:30",
-    "title": "Maccabee–Marino–Walker&nbsp;",
-    "description": null,
-    "url": "https://www.sowiesoberlin.com/",
-    "image_url": null,
-    "price": "Donation",
-    "scraped_at": "2026-11-15T14:24:26.299516+00:00"
-  },
-  {
-    "venue": "A-trane",
-    "venue_slug": "atrane",
-    "venue_tag": "jazz",
-    "date": "2026-11-18",
-    "time": "20:30",
-    "title": "A-TRANE PRÄSENTIERT DAY1: Thomas Stieger «CHOICES» FEAT: Simon Oslender-Igor Osypov-Marc Doffey-Peter Gall",
-    "description": null,
-    "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-day1thomas-stiegerchoicesfeat-simon-oslender-igor-osypov-marc-doffey-peter-gall/",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
-  },
-  {
-    "venue": "B-Flat",
-    "venue_slug": "bflat",
-    "venue_tag": "jazz",
-    "date": "2026-11-18",
-    "time": "21:00",
-    "title": "Robins Nest - Jamsession",
-    "description": null,
-    "url": "https://b-flat-berlin.de/events/fm8nhbrs2fm45tx-zxf8x-rr9nj",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
-  },
-  {
-    "venue": "ZigZag",
-    "venue_slug": "zigzag",
-    "venue_tag": "jazz",
-    "date": "2026-11-18",
-    "time": null,
-    "title": "ZIG ZAG HALL: Jasmin Tabatabai",
-    "description": "(Jazz)Jasmin Tabatabaiund das David Klein Quartettpräsentieren mit„Jagd auf Rehe“ein vielseitiges Programm zwischen Jazz, Chanson und Pop. Von Schubert über Hildegard Knef und Nick Drake bis zu den Beatles treffen überraschende Neuinterpretationen auf eigene Kompositionen.",
-    "url": "https://www.zigzag-jazzclub.berlin/program-mai/jasmintabatabai",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
-  },
-  {
-    "venue": "Donau115",
-    "venue_slug": "donau115",
-    "venue_tag": "bar",
-    "date": "2026-11-18",
-    "time": null,
-    "title": "Matthieu Mazué “Turn of Events” feat Francisco Mela and Diego Hedez",
-    "description": "A new project initiated in New York City by pianist Matthieu Mazué, “Turn of Events” brings\ntogether three musicians with strong and distinct musical visions, each widely recognized for their\nexceptional improvisational talents. Alongside Mazué is drummer Francisco Mela, a major figure\non the contemporary jazz scene who has performed with McCoy Tyner and Kenny Barron, and\ntrumpeter Diego Hedez, a regular collaborator of bassist William Parker.\n\nTogether, they explore new sonic territories within a deliberately bassless formation — an artistic\nchoice that frees the piano from its traditionally codified harmonic role. This absence opens the\nway to a more transparent sound and a lighter, freer approach to the instrument. The dialogue\nbetween piano and drums becomes a central pillar — not only supporting the trumpet but also\nredefining the piano’s traditional role as accompanist. The drums, in turn, unfold with remarkable\nrhythmic freedom, shaping the contours of improvisation with flexibility and inventiveness.",
-    "url": "https://www.facebook.com/matmaz21/",
-    "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1785511532/j16ivpuzfkxpkr57hwhc.jpg",
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
-  },
-  {
-    "venue": "Huxley Neue Welt",
-    "venue_slug": "huxley",
-    "venue_tag": "live",
-    "date": "2026-11-19",
-    "time": "19:00",
-    "title": "Eluveitie",
-    "description": null,
-    "url": "https://huxleysneuewelt.de/event/2026-11-19-eluveitie",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
-  },
-  {
-    "venue": "Gretchen",
-    "venue_slug": "gretchen",
-    "venue_tag": "electronic",
-    "date": "2026-11-19",
-    "time": "19:30",
-    "title": "G SESSIONS - 360 ° (Live) Show ft. RAY LOZANO, ADEOLU & CHRISTIAN PROMMER",
-    "description": null,
-    "url": "https://www.gretchen-club.de/detail.php?id=3622",
-    "image_url": "https://www.gretchen-club.de/bilder_upload/6ae9ca5260a47_261119_G Sessions_T4G.jpg",
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
-  },
-  {
-    "venue": "Paloma Bar",
-    "venue_slug": "paloma",
-    "venue_tag": "electronic",
-    "date": "2026-11-19",
-    "time": "20:00",
-    "title": "GROOVE BURO",
-    "description": null,
-    "url": "https://palomabar.de/programm.php",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.849903+00:00"
-  },
-  {
-    "venue": "Schokoladen",
-    "venue_slug": "schokoladen",
-    "venue_tag": "live",
-    "date": "2026-11-19",
-    "time": "20:00",
-    "title": "Apart (emo-/indie-rock, fr) & Llana (math-rock, bln)",
-    "description": null,
-    "url": "https://vvk.link/4m46h4g",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.875777+00:00"
-  },
-  {
-    "venue": "A-trane",
-    "venue_slug": "atrane",
-    "venue_tag": "jazz",
-    "date": "2026-11-19",
-    "time": "20:30",
-    "title": "A-TRANE PRÄSENTIERT DAY2: Thomas Stieger «CHOICES» FEAT: Simon Oslender-Igor Osypov-Marc Doffey-Peter Gall",
-    "description": null,
-    "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-day2thomas-stiegerchoicesfeat-simon-oslender-igor-osypov-marc-doffey-peter-gall/",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
-  },
-  {
-    "venue": "B-Flat",
-    "venue_slug": "bflat",
-    "venue_tag": "jazz",
-    "date": "2026-11-19",
-    "time": "21:00",
-    "title": "The Ari Erev Group",
-    "description": null,
-    "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
-  },
-  {
-    "venue": "ZigZag",
-    "venue_slug": "zigzag",
-    "venue_tag": "jazz",
-    "date": "2026-11-19",
-    "time": null,
-    "title": "ZIG ZAG HALL: Samara Joy",
-    "description": "(Jazz)Nach inzwischensechs Grammy-Awards zähltSamara Joyzu den absoluten Superstars der Jazzwelt.",
-    "url": "https://www.zigzag-jazzclub.berlin/program-mai/samarajoy26-3m4t7",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
-  },
-  {
-    "venue": "Donau115",
-    "venue_slug": "donau115",
-    "venue_tag": "bar",
-    "date": "2026-11-19",
-    "time": null,
-    "title": "Thursday Jazz Jam",
-    "description": "FEAT. SWINGING LINEUPS EVERY WEEK\ndoors: 19:30 / opening set: 20:00 / jam: 21:00",
-    "url": "https://www.facebook.com/events/904352819000250",
-    "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1778233985/z0kfnvxn860hvb8fpe3e.jpg",
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
-  },
-  {
-    "venue": "Gretchen",
-    "venue_slug": "gretchen",
-    "venue_tag": "electronic",
-    "date": "2026-11-20",
-    "time": "19:30",
-    "title": "LITTLE BARRIE",
-    "description": null,
-    "url": "https://www.gretchen-club.de/detail.php?id=3502",
-    "image_url": "https://www.gretchen-club.de/bilder_upload/69fb018e1cedf_261120_Little Barrie_By Lee Vincent Grubb_T4G.JPG",
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
-  },
-  {
-    "venue": "Huxley Neue Welt",
-    "venue_slug": "huxley",
-    "venue_tag": "live",
-    "date": "2026-11-20",
-    "time": "20:00",
-    "title": "THE HARDKISS",
-    "description": null,
-    "url": "https://huxleysneuewelt.de/event/2026-11-20-the-hardkiss",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
-  },
-  {
-    "venue": "Schokoladen",
-    "venue_slug": "schokoladen",
-    "venue_tag": "live",
-    "date": "2026-11-20",
-    "time": "20:00",
-    "title": "ParkPunk (deutschpunk, regensburg) + FCKSCHNTZL (punk-rock, bln)",
-    "description": null,
-    "url": "https://vvk.link/4grkqxc",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.875777+00:00"
-  },
-  {
-    "venue": "Sowieso",
-    "venue_slug": "sowieso",
-    "venue_tag": "jazz",
-    "date": "2026-11-20",
-    "time": "20:30",
-    "title": "Fare &nbsp;",
-    "description": null,
-    "url": "https://www.sowiesoberlin.com/",
-    "image_url": null,
-    "price": "Donation",
-    "scraped_at": "2026-11-15T14:24:26.299516+00:00"
-  },
-  {
-    "venue": "A-trane",
-    "venue_slug": "atrane",
-    "venue_tag": "jazz",
-    "date": "2026-11-20",
-    "time": "20:30",
-    "title": "A-TRANE PRÄSENTIERT TAG1: Christoph Titz & Band «August Stories» Feat: Gero Körner-Thomy Jordi-Alfonso Garrido",
-    "description": null,
-    "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-tag1christoph-titz-bandaugust-storiesfeat-gero-koerner-thomy-jordi-alfonso-garrido/",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
-  },
-  {
-    "venue": "B-Flat",
-    "venue_slug": "bflat",
-    "venue_tag": "jazz",
-    "date": "2026-11-20",
-    "time": "21:00",
-    "title": "SUPERSALAD",
-    "description": null,
-    "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
-  },
-  {
-    "venue": "Paloma Bar",
-    "venue_slug": "paloma",
-    "venue_tag": "electronic",
-    "date": "2026-11-20",
-    "time": "22:00",
-    "title": "TOYS TAKEOVER!",
-    "description": null,
-    "url": "https://palomabar.de/programm.php",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.849903+00:00"
-  },
-  {
-    "venue": "Gretchen",
-    "venue_slug": "gretchen",
-    "venue_tag": "electronic",
-    "date": "2026-11-20",
-    "time": "23:30",
-    "title": "Recycle: CLASSIX",
-    "description": null,
-    "url": "https://www.gretchen-club.de/detail.php?id=3614",
-    "image_url": "https://www.gretchen-club.de/bilder_upload/6ad5ef2ca6d7c_261120_Recycle_Classix_1080x1350.png",
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
-  },
-  {
-    "venue": "ZigZag",
-    "venue_slug": "zigzag",
-    "venue_tag": "jazz",
-    "date": "2026-11-20",
-    "time": null,
-    "title": "ZIG ZAG HALL: Jazzanova (live) feat. Wayne Snow and Clara Hill",
-    "description": "(Jazz, Nu Jazz, Groove)„In Between“ gilt bis heute als wegweisende Verbindung von samplebasierten Beats und Live-Instrumenten und prägte den Sound desNu Jazzentscheidend mit. Mehr als zwanzig Jahre später überträgt dieJazzanova Live Banddiese Musik auf die Bühne!",
-    "url": "https://www.zigzag-jazzclub.berlin/program-mai/jazzanovalive",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
-  },
-  {
-    "venue": "Donau115",
-    "venue_slug": "donau115",
-    "venue_tag": "bar",
-    "date": "2026-11-20",
-    "time": null,
-    "title": "Tal Mia Everything",
-    "description": "Mia Knop Jacobsen is an award-winning Danish musician, composer, and music producer renowned for her captivating vocals, innovative compositions, and dynamic productions. Over a career spanning more than a decade, Mia has garnered international acclaim for her unique fusion of genres, effortlessly blending modern jazz, contemporary pop, and electronic elements into a sound that is distinctly her own. As both a solo artist and a collaborator, she has toured extensively across South America, Asia, North America, and Europe, performing at prestigious festivals and venues including Jazz Open Stuttgart, Kennedy Center for Performing Arts, and Belgrade Jazz Festival.\n\nBerlin-based singer-songwriter and guitarist Tal Arditi creates intimate, cinematic live\nperformances where acoustic songwriting meets ambient electronics. Using live looping, layered guitars, vocals, and subtle electronic textures, he builds immersive soundscapes in real time, turning each concert into a unique experience.\n\nFollowing the release of his debut album Love Myself on Swiss label Mouthwatering Records, Tal is touring Europe with a show that moves seamlessly between delicate solo moments and rich, expansive arrangements. The album was launched with a sold-out release show at Kantine am Berghain and received extensive support from German media, including Album of the Week at WDR 3 Resonanzen and SR Kultur, alongside airplay and live sessions on Deutschlandfunk Kultur, FluxFM, Bayern 2, MDR Kultur, and rbb radioeins.\n\nAfter touring with artists including Black Sea Dahu and Steph Strings, collaborating with members of The Rolling Stones, and performing at Sydney Festival, Tal continues to captivate audiences with performances that are both emotionally honest and musically adventurous.",
-    "url": "https://donau115.de/",
-    "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1790407961/dn9qhon8oqbikwlhjv39.png",
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
-  },
-  {
-    "venue": "Huxley Neue Welt",
-    "venue_slug": "huxley",
-    "venue_tag": "live",
-    "date": "2026-11-21",
-    "time": "19:00",
-    "title": "100 KILO HERZ + DREI METER FELDWEG",
-    "description": null,
-    "url": "https://huxleysneuewelt.de/event/2026-11-21-100-kilo-herz-drei-meter-feldweg",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
-  },
-  {
-    "venue": "Schokoladen",
-    "venue_slug": "schokoladen",
-    "venue_tag": "live",
-    "date": "2026-11-21",
-    "time": "20:00",
-    "title": "Awesome Scampis (ska- + pop-punk) + Buster Beat (ska)",
-    "description": null,
-    "url": "https://vvk.link/4a7v8j4",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.875777+00:00"
-  },
-  {
-    "venue": "Sowieso",
-    "venue_slug": "sowieso",
-    "venue_tag": "jazz",
-    "date": "2026-11-21",
-    "time": "20:30",
-    "title": "Ruiqi Wang",
-    "description": null,
-    "url": "https://www.sowiesoberlin.com/",
-    "image_url": null,
-    "price": "Donation",
-    "scraped_at": "2026-11-15T14:24:26.299516+00:00"
-  },
-  {
-    "venue": "A-trane",
-    "venue_slug": "atrane",
-    "venue_tag": "jazz",
-    "date": "2026-11-21",
-    "time": "20:30",
-    "title": "A-TRANE PRÄSENTIERT TAG2: Christoph Titz & Band «August Stories» Feat: Gero Körner-Thomy Jordi-Alfonso Garrido",
-    "description": null,
-    "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-tag2christoph-titz-bandaugust-storiesfeat-gero-koerner-thomy-jordi-alfonso-garrido/",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
-  },
-  {
-    "venue": "B-Flat",
-    "venue_slug": "bflat",
-    "venue_tag": "jazz",
-    "date": "2026-11-21",
-    "time": "21:00",
-    "title": "Tempo Havanna",
-    "description": null,
-    "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
-  },
-  {
-    "venue": "Paloma Bar",
-    "venue_slug": "paloma",
-    "venue_tag": "electronic",
-    "date": "2026-11-21",
-    "time": "22:00",
-    "title": "PALOMA INVITES",
-    "description": null,
-    "url": "https://palomabar.de/programm.php",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.849903+00:00"
-  },
-  {
-    "venue": "Gretchen",
-    "venue_slug": "gretchen",
-    "venue_tag": "electronic",
-    "date": "2026-11-21",
-    "time": "23:00",
-    "title": "THE BUG presents: PRESSURE",
-    "description": null,
-    "url": "https://www.gretchen-club.de/detail.php?id=3598",
-    "image_url": "https://www.gretchen-club.de/bilder_upload/6aa24ad3596ee_261121_Pressure.jpg",
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
-  },
-  {
-    "venue": "ZigZag",
-    "venue_slug": "zigzag",
-    "venue_tag": "jazz",
     "date": "2026-11-21",
     "time": null,
     "title": "Artemis",
@@ -660,20 +10,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/artemis",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
-  },
-  {
-    "venue": "Donau115",
-    "venue_slug": "donau115",
-    "venue_tag": "bar",
-    "date": "2026-11-21",
-    "time": null,
-    "title": "FRIGO feat. Bruno Bode",
-    "description": "Somewhere along their search, the trio FRIGO begins to speak a musical language that follows its very own grammar. While drawing on avant-garde vocabulary from contemporary classical music and modern jazz, they never lose sight of form, expression – and thus, accessibility.\nTheir distinctive performance of original compositions explores polyrhythmic structures and extended harmony, providing a foundation for exciting improvisations full of surprising twists and vivid interplay. Their goal is to create striking moments of clarity, yet the music also thrives on the ambiguity born from their expanded approach to rhythm and harmony. Through their balanced acoustic sound, this polyphony ultimately converges into a singular, powerful musical expression – articulated with great intensity and sincerity.",
-    "url": "https://donau115.de/",
-    "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1791106251/cclfspmwzxm8bkkdv2rj.jpg",
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "Paloma Bar",
@@ -686,7 +23,7 @@
     "url": "https://palomabar.de/programm.php",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.849903+00:00"
+    "scraped_at": "2026-11-22T14:57:29.233948+00:00"
   },
   {
     "venue": "B-Flat",
@@ -699,7 +36,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy-kkx6e",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -712,7 +49,7 @@
     "url": "https://huxleysneuewelt.de/event/2026-11-22-ronis-goliath",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "ZigZag",
@@ -725,7 +62,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/jefflor",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "Donau115",
@@ -738,7 +75,7 @@
     "url": "https://donau115.de/",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1792836393/heuclbeikiausbp45u9l.png",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "Schokoladen",
@@ -751,7 +88,7 @@
     "url": "https://vvk.link/4nfov74",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.875777+00:00"
+    "scraped_at": "2026-11-22T14:57:29.238399+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -764,7 +101,7 @@
     "url": "https://huxleysneuewelt.de/event/2026-11-23-h1ghr-season-in-europe",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Gretchen",
@@ -775,9 +112,9 @@
     "title": "ANDREEW // CANCELLED",
     "description": null,
     "url": "https://www.gretchen-club.de/detail.php?id=3524",
-    "image_url": "https://www.gretchen-club.de/bilder_upload/6a1817306a368_261123_Andreew_Header_EventStart.png",
+    "image_url": "https://www.gretchen-club.de/bilder_upload/6b01ab03ba17c_6a1817306a368_261123_Andreew_Header_EventStart.png",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "A-trane",
@@ -785,12 +122,12 @@
     "venue_tag": "jazz",
     "date": "2026-11-23",
     "time": "20:30",
-    "title": "A-TRANE PRÄSENTIERT: ANDREAS SCHMIDT & FRIENDS HEUTE MIT:",
+    "title": "A-TRANE PRÄSENTIERT: ANDREAS SCHMIDT & FRIENDS HEUTE MIT: JONAS WESTERGAARD-ROLAND SCHNEIDER",
     "description": null,
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiertandreas-schmidt-friendsheute-mit-173/",
     "image_url": null,
     "price": "Free",
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "ZigZag",
@@ -803,7 +140,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/jibjune26-3pjnl-b9cyf",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "Gretchen",
@@ -816,7 +153,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3435",
     "image_url": "https://www.gretchen-club.de/bilder_upload/699c57cb9b072_261124_The Veils_Frances Carter.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -829,7 +166,7 @@
     "url": "https://huxleysneuewelt.de/event/2026-11-24-strangelove-the-depeche-mode-experience",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Schokoladen",
@@ -842,7 +179,7 @@
     "url": "https://vvk.link/4pntt80",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.875777+00:00"
+    "scraped_at": "2026-11-22T14:57:29.238399+00:00"
   },
   {
     "venue": "A-trane",
@@ -850,12 +187,12 @@
     "venue_tag": "jazz",
     "date": "2026-11-24",
     "time": "20:30",
-    "title": "A-TRANE PRÄSENTIERT: TC.KYLIE «Before RE:Conciliation» Tour 2026 FEAt: JOYA WITH: Natasha Petrović-Karlos Hall-Indigo Pearce-Alex Skinner",
+    "title": "LETZTEN PLÄTZE AN DER BAR-LAST SEATS LEFT AT THE BAR A-TRANE PRÄSENTIERT: TC.KYLIE «Before RE:Conciliation» Tour 2026 FEAt: JOYA WITH: Natasha Petrović-Karlos Hall-Indigo Pearce-Alex Skinner",
     "description": null,
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentierttc-kyliebefore-reconciliation-tour-2026-feat-joyawith-natasha-petrovic-karlos-hall-indigo-pearce-alex-skinner/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -868,7 +205,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy-kkx6e-7pzye",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "ZigZag",
@@ -881,7 +218,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/bwnarwjfpss3x6p-c38nm-ntfs4-hcxx7-95y6w-l9w8t-8mttw-t32n4",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "Donau115",
@@ -894,7 +231,7 @@
     "url": "https://www.facebook.com/photo/?fbid=1629237932542727&set=gm.1532792951738317",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1778233284/vz0nltxbobcm6vshwa3a.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "Gretchen",
@@ -907,7 +244,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3567",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6a54c2970f74a_261125_Venjent_Chilli Tribe Rec.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -920,7 +257,7 @@
     "url": "https://huxleysneuewelt.de/event/2026-11-25-horsegiirl",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Sowieso",
@@ -933,7 +270,7 @@
     "url": "https://www.sowiesoberlin.com/",
     "image_url": null,
     "price": "Donation",
-    "scraped_at": "2026-11-15T14:24:26.299516+00:00"
+    "scraped_at": "2026-11-22T14:57:28.064248+00:00"
   },
   {
     "venue": "A-trane",
@@ -941,12 +278,12 @@
     "venue_tag": "jazz",
     "date": "2026-11-25",
     "time": "20:30",
-    "title": "A-TRANE PRÄSENTIERT: Mathias Ruppnig «FOAM» Album Release FEAT: Gianni Gagliardi-Tony Tixier-Lorenz Heigenhuber",
+    "title": "A-TRANE PRÄSENTIERT: Mathias Ruppnig «FOAM» Album Release FEAT: Gianni Gagliardi-Tony Tixier-Lorenz Heigenhuber SPECIAL GUEST: MATILDA ABRAHAM",
     "description": null,
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiertmathias-ruppnigfoam-album-releasefeat-gianni-gagliardi-tony-tixier-lorenz-heigenhuber/",
     "image_url": null,
     "price": "Free",
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -959,7 +296,7 @@
     "url": "https://b-flat-berlin.de/events/lswg3btcxjmsnlt-458yl-a36fa-dgnlm-dpjak-d94fw-l8ery-c4f4h-h437d-z8ap5-4m9xc-kkrtw-le9t8-2jpf2-sbs62-h6437-l2mxe-awdyg-bw5r8-k4gdx-ynbf2-9zswz-h64ej-9lfnk-4dk2t-gl3w7-hfdpp-p9k5f-d5amc-tlmag",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "ZigZag",
@@ -972,7 +309,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/ari26",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "Donau115",
@@ -985,7 +322,7 @@
     "url": "https://donau115.de/",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1791974634/uq5hi5bkaezljskkgdkz.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "Donau115",
@@ -998,7 +335,7 @@
     "url": "https://www.facebook.com/jamichael123/",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1792526298/xbpmveyq4mjw33bi2mqb.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -1011,7 +348,7 @@
     "url": "https://huxleysneuewelt.de/event/2026-11-26-artemas",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Paloma Bar",
@@ -1024,7 +361,7 @@
     "url": "https://palomabar.de/programm.php",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.849903+00:00"
+    "scraped_at": "2026-11-22T14:57:29.233948+00:00"
   },
   {
     "venue": "Schokoladen",
@@ -1037,7 +374,7 @@
     "url": "https://vvk.link/4okrrxs",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.875777+00:00"
+    "scraped_at": "2026-11-22T14:57:29.238399+00:00"
   },
   {
     "venue": "Sowieso",
@@ -1050,7 +387,7 @@
     "url": "https://www.sowiesoberlin.com/",
     "image_url": null,
     "price": "Donation",
-    "scraped_at": "2026-11-15T14:24:26.299516+00:00"
+    "scraped_at": "2026-11-22T14:57:28.064248+00:00"
   },
   {
     "venue": "A-trane",
@@ -1058,12 +395,12 @@
     "venue_tag": "jazz",
     "date": "2026-11-26",
     "time": "20:30",
-    "title": "A-TRANE PRÄSENTIERT: THÄRICHENS TENTETT FEAT: Michael Schiefel-Sven Klammer-Jan von Klewitz-Andreas Spannagel-Nikolaus Leistle-Sören Fischer-Robert Kessler-Andreas Henze-Kai Schönburg",
+    "title": "A-TRANE PRÄSENTIERT: THÄRICHENS TENTETT FEAT: Michael Schiefel-Sven Klammer-Jan von Klewitz-Andreas Spannagel-Nikolaus Leistle-Sören Fischer-Robert Kessler-Andreas Henze-Kai Schönburg SPECIAL GUEST: ERIK LEUTHÄUSER",
     "description": null,
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiertthaerichens-tentettfeat-michael-schiefel-sven-klammer-jan-von-klewitz-andreas-spannagel-nikolaus-leistle-soeren-fischer-robert-kessler-andreas-henze-kai-schoenburg/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -1076,7 +413,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy-kkx6e-7pzye-l43l6",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "Donau115",
@@ -1089,7 +426,7 @@
     "url": "https://www.facebook.com/events/904352819000250",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1778233985/z0kfnvxn860hvb8fpe3e.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -1102,20 +439,7 @@
     "url": "https://huxleysneuewelt.de/event/2026-11-27-swiss-die-andern",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
-  },
-  {
-    "venue": "Schokoladen",
-    "venue_slug": "schokoladen",
-    "venue_tag": "live",
-    "date": "2026-11-27",
-    "time": "20:00",
-    "title": "CAVA (Record Release Day 1) & APOLLO",
-    "description": null,
-    "url": "https://vvk.link/4lit0i8",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.875777+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "A-trane",
@@ -1128,7 +452,20 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-im-heimathafen-in-kooperation-mit-new-berlin-konzerte-eb-davis-the-superband-feat-kat-balounberlin-special-2/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
+  },
+  {
+    "venue": "Schokoladen",
+    "venue_slug": "schokoladen",
+    "venue_tag": "live",
+    "date": "2026-11-27",
+    "time": "20:00",
+    "title": "CAVA (Record Release Day 1) & APOLLO",
+    "description": null,
+    "url": "https://vvk.link/4lit0i8",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:29.238399+00:00"
   },
   {
     "venue": "Sowieso",
@@ -1141,7 +478,7 @@
     "url": "https://www.sowiesoberlin.com/",
     "image_url": null,
     "price": "Donation",
-    "scraped_at": "2026-11-15T14:24:26.299516+00:00"
+    "scraped_at": "2026-11-22T14:57:28.064248+00:00"
   },
   {
     "venue": "A-trane",
@@ -1154,7 +491,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-presents-blues-day1will-jacobs-the-unitberlin-late-album-release-concertgoldfish-bluesfeat-christian-keymer-arne-imig-brian-d-sauls/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -1167,7 +504,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy-kkx6e-7pzye-l43l6-9lzn2",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "Gretchen",
@@ -1180,7 +517,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3602",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6ab11bfe47df2_261127_disco tehran.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Paloma Bar",
@@ -1193,7 +530,7 @@
     "url": "https://palomabar.de/programm.php",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.849903+00:00"
+    "scraped_at": "2026-11-22T14:57:29.233948+00:00"
   },
   {
     "venue": "ZigZag",
@@ -1206,7 +543,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/tribway",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "Donau115",
@@ -1219,7 +556,7 @@
     "url": "https://www.facebook.com/tryonband",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1781211030/sxcvyi2msaumtmixnxpv.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "Gretchen",
@@ -1230,9 +567,22 @@
     "title": "Cosmo presents: BIG UP! Berlin",
     "description": null,
     "url": "https://www.gretchen-club.de/detail.php?id=3606",
-    "image_url": "https://www.gretchen-club.de/bilder_upload/6ab62dbfdfd40_261128_Big Up_1080x1080_T4G.jpg",
+    "image_url": "https://www.gretchen-club.de/bilder_upload/6afd830a56ca4_261128_Big Up_1080x1080_T4G.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
+  },
+  {
+    "venue": "Schokoladen",
+    "venue_slug": "schokoladen",
+    "venue_tag": "live",
+    "date": "2026-11-28",
+    "time": "20:00",
+    "title": "CAVA (Record Release Day 2) & Catch As Catch Can",
+    "description": null,
+    "url": "https://vvk.link/4lkrqsw",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:29.238399+00:00"
   },
   {
     "venue": "Sowieso",
@@ -1245,7 +595,7 @@
     "url": "https://www.sowiesoberlin.com/",
     "image_url": null,
     "price": "Donation",
-    "scraped_at": "2026-11-15T14:24:26.299516+00:00"
+    "scraped_at": "2026-11-22T14:57:28.064248+00:00"
   },
   {
     "venue": "A-trane",
@@ -1258,7 +608,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-presents-blues-day2will-jacobs-the-unitberlin-late-album-release-concertgoldfish-bluesfeat-christian-keymer-arne-imig-brian-d-sauls/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -1271,7 +621,7 @@
     "url": "https://b-flat-berlin.de/events/5xxaa8thhyalb2r-ccpst-gx3nz",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "Paloma Bar",
@@ -1284,7 +634,7 @@
     "url": "https://palomabar.de/programm.php",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.849903+00:00"
+    "scraped_at": "2026-11-22T14:57:29.233948+00:00"
   },
   {
     "venue": "ZigZag",
@@ -1297,7 +647,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/petwh",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "Donau115",
@@ -1310,7 +660,7 @@
     "url": "https://www.facebook.com/share/1N4W5qidMw/?mibextid=wwXIfr",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "Paloma Bar",
@@ -1323,7 +673,7 @@
     "url": "https://palomabar.de/programm.php",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.849903+00:00"
+    "scraped_at": "2026-11-22T14:57:29.233948+00:00"
   },
   {
     "venue": "A-trane",
@@ -1336,7 +686,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-presentscarolina-bubbicovocaliagroundup-records-new-album-tourfeat-filippo-bubbico-gabriel-prado/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "Gretchen",
@@ -1349,7 +699,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3547",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6a3bb4fa734be_vorlage website.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -1362,7 +712,7 @@
     "url": "https://huxleysneuewelt.de/event/2026-11-29-kodaline",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "B-Flat",
@@ -1375,7 +725,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy-kkx6e-7pzye-l43l6-9lzn2-zxfyt",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "ZigZag",
@@ -1388,7 +738,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/tryontasos",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -1401,7 +751,7 @@
     "url": "https://huxleysneuewelt.de/event/2026-11-30-thrown",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Gretchen",
@@ -1414,7 +764,20 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3453",
     "image_url": "https://www.gretchen-club.de/bilder_upload/69c13d5aa4af2_261130_Okvsho_Dylan James Moore_t4g.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
+  },
+  {
+    "venue": "Schokoladen",
+    "venue_slug": "schokoladen",
+    "venue_tag": "live",
+    "date": "2026-11-30",
+    "time": "20:00",
+    "title": "Shaking Hand (post-rock, uk) & Sweetspot (noise-dream-pop, bln)",
+    "description": null,
+    "url": "https://vvk.link/4dxgwog",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:29.238399+00:00"
   },
   {
     "venue": "A-trane",
@@ -1427,20 +790,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiertandreas-schmidt-friendsheute-mit-177/",
     "image_url": null,
     "price": "Free",
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
-  },
-  {
-    "venue": "Gretchen",
-    "venue_slug": "gretchen",
-    "venue_tag": "electronic",
-    "date": "2026-12-01",
-    "time": "19:30",
-    "title": "TOSHIKI SOEJIMA",
-    "description": null,
-    "url": "https://www.gretchen-club.de/detail.php?id=3581",
-    "image_url": "https://www.gretchen-club.de/bilder_upload/6a7ec93350bec_261201_Toshiki Soejima_Credits_Gaku Kato-Christian Petersen-Clausen_T4G.jpg",
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -1453,7 +803,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy-kkx6e-7pzye-l43l6-9lzn2-zxfyt-e5nfx",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "ZigZag",
@@ -1466,7 +816,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/bwnarwjfpss3x6p-c38nm-ntfs4-hcxx7-lma26-3g79a-kbx6t",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "Donau115",
@@ -1479,7 +829,33 @@
     "url": "https://www.facebook.com/photo/?fbid=1629237932542727&set=gm.1532792951738317",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1778233284/vz0nltxbobcm6vshwa3a.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
+  },
+  {
+    "venue": "Gretchen",
+    "venue_slug": "gretchen",
+    "venue_tag": "electronic",
+    "date": "2026-12-01",
+    "time": null,
+    "title": "TOSHIKI SOEJIMA",
+    "description": null,
+    "url": "https://www.gretchen-club.de/detail.php?id=3581",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
+  },
+  {
+    "venue": "Schokoladen",
+    "venue_slug": "schokoladen",
+    "venue_tag": "live",
+    "date": "2026-12-02",
+    "time": "20:00",
+    "title": "Saba Lou (bln, r'n'b / soul / songwriter) Rec Release!",
+    "description": null,
+    "url": "https://vvk.link/4ppyz00",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:29.238399+00:00"
   },
   {
     "venue": "A-trane",
@@ -1492,7 +868,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiertesther-kaiser-alexander-wienandbreathing-vinyl-release-concertfeat-tilmann-dehnhard-athina-kontou/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -1505,7 +881,7 @@
     "url": "https://b-flat-berlin.de/events/fm8nhbrs2fm45tx-zxf8x-rr9nj-dmt8r",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "ZigZag",
@@ -1518,7 +894,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/chicagolec",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "Donau115",
@@ -1531,7 +907,7 @@
     "url": "https://donau115.de/",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1789289592/dx3fkz9dnikcnpsdvcez.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "Donau115",
@@ -1544,7 +920,7 @@
     "url": "https://www.facebook.com/midorihiranomusic",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1791121734/sba6ipp7vos3xp9a5eiy.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "Gretchen",
@@ -1557,7 +933,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3640",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6af19bffceda7_261203_G Sessions_1080x1080_T4G.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -1570,20 +946,33 @@
     "url": "https://huxleysneuewelt.de/event/2026-12-03-voelkerball",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
-    "venue": "A-trane",
-    "venue_slug": "atrane",
+    "venue": "Schokoladen",
+    "venue_slug": "schokoladen",
+    "venue_tag": "live",
+    "date": "2026-12-03",
+    "time": "20:00",
+    "title": "The Wants (post-punk, nyc) & Schnallo (wave, bln)",
+    "description": null,
+    "url": "https://vvk.link/4kke5qo",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:29.238399+00:00"
+  },
+  {
+    "venue": "Sowieso",
+    "venue_slug": "sowieso",
     "venue_tag": "jazz",
     "date": "2026-12-03",
     "time": "20:30",
-    "title": "A-TRANE PRÄSENTIERT: Trio:Blur Feat: Emmanuel Walter-Lucas Rauch-Pepe Berns",
+    "title": "Asger Nissen IVtet&nbsp;",
     "description": null,
-    "url": "https://a-trane.de/Events-Directory/a-trane-praesentierttrioblurfeat-emmanuel-walter-lucas-rauch-pepe-berns/",
+    "url": "https://www.sowiesoberlin.com/",
     "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "price": "Donation",
+    "scraped_at": "2026-11-22T14:57:28.064248+00:00"
   },
   {
     "venue": "B-Flat",
@@ -1596,7 +985,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy-kkx6e-7pzye-l43l6-9lzn2-zxfyt-3gyk6",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "ZigZag",
@@ -1609,7 +998,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/eessdd",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "Donau115",
@@ -1622,7 +1011,7 @@
     "url": "https://www.facebook.com/events/904352819000250",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1778233985/z0kfnvxn860hvb8fpe3e.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "Gretchen",
@@ -1635,7 +1024,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3509",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6a030e33c2a16_vorlage website.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -1648,7 +1037,20 @@
     "url": "https://huxleysneuewelt.de/event/2026-12-04-jimmy-kelly-the-streetorchestra",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
+  },
+  {
+    "venue": "Sowieso",
+    "venue_slug": "sowieso",
+    "venue_tag": "jazz",
+    "date": "2026-12-04",
+    "time": "20:30",
+    "title": "FEAR O’ SHE &nbsp;",
+    "description": null,
+    "url": "https://www.sowiesoberlin.com/",
+    "image_url": null,
+    "price": "Donation",
+    "scraped_at": "2026-11-22T14:57:28.064248+00:00"
   },
   {
     "venue": "A-trane",
@@ -1661,7 +1063,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiertolivia-trummersongbook-from-twenty-years-5tetfeat-ariel-bart-johannes-lauer-makar-novikov-mathias-ruppnig/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -1674,7 +1076,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy-kkx6e-7pzye-l43l6-9lzn2-zxfyt-3gyk6-f3wlh",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "Gretchen",
@@ -1682,12 +1084,12 @@
     "venue_tag": "electronic",
     "date": "2026-12-04",
     "time": "23:59",
-    "title": "AFRO HAUS",
+    "title": "AFRO LATIN FESTIVAL",
     "description": null,
     "url": "https://www.gretchen-club.de/detail.php?id=3642",
-    "image_url": "https://www.gretchen-club.de/bilder_upload/6af1ced94823e_afrohaus.jpg",
+    "image_url": "https://www.gretchen-club.de/bilder_upload/6afaeca733b06_vorlage website.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "ZigZag",
@@ -1700,7 +1102,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/shshdsjdsjd",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "Donau115",
@@ -1713,7 +1115,7 @@
     "url": "https://www.facebook.com/iosypov",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1792758003/cub8k3smecewdke2mcqx.png",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "Gretchen",
@@ -1726,7 +1128,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3557",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6a4b8c8cec397_vorlage website.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -1739,7 +1141,20 @@
     "url": "https://huxleysneuewelt.de/event/2026-12-05-itchy",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
+  },
+  {
+    "venue": "Sowieso",
+    "venue_slug": "sowieso",
+    "venue_tag": "jazz",
+    "date": "2026-12-05",
+    "time": "20:30",
+    "title": "Bhob Rainey",
+    "description": "Bhob Rainey (soprano saxophone, Mazen Kerbaj (trumpet) & Magda Mayas (piano)",
+    "url": "https://www.sowiesoberlin.com/",
+    "image_url": null,
+    "price": "Donation",
+    "scraped_at": "2026-11-22T14:57:28.064248+00:00"
   },
   {
     "venue": "A-trane",
@@ -1752,7 +1167,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiertmike-russell-back-againfunky-soul-kitchenfeat-charles-sammons-dicarlo-rudy-redl/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -1765,7 +1180,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy-kkx6e-7pzye-l43l6-9lzn2-zxfyt-3gyk6-f3wlh-ktyc4",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "Gretchen",
@@ -1778,7 +1193,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3641",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6af1ce8e95f86_261205_Hollywood tramp.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Donau115",
@@ -1791,7 +1206,7 @@
     "url": "https://www.facebook.com/profile.php?id=100009563141475",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1780837351/pjm2aqbkclnszjya6gaa.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "A-trane",
@@ -1804,7 +1219,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-presents-sunday-concertmia-knop-jacobsenalbum-release-concert-closerfeat-jeppe-holst-raphael-jesus-braga/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -1817,7 +1232,7 @@
     "url": "https://huxleysneuewelt.de/event/2026-12-06-artemas",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "B-Flat",
@@ -1830,7 +1245,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy-kkx6e-7pzye-l43l6-9lzn2-zxfyt-3gyk6-f3wlh-ktyc4-jlbtg",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "Gretchen",
@@ -1843,7 +1258,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3560",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -1856,7 +1271,7 @@
     "url": "https://huxleysneuewelt.de/event/2026-12-07-xwave",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "A-trane",
@@ -1869,7 +1284,20 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiertandreas-schmidt-friendsheute-mit-174/",
     "image_url": null,
     "price": "Free",
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
+  },
+  {
+    "venue": "ZigZag",
+    "venue_slug": "zigzag",
+    "venue_tag": "jazz",
+    "date": "2026-12-07",
+    "time": null,
+    "title": "The JIB Sessions",
+    "description": "(Jazz)Unsere Kooperation mit demJazz-Institut Berlin:Wieder einmal laden wir Deutschlands beste junge Jazztalente in den ZigZag ein um ihnen eine angemessene Bühne zu geben!",
+    "url": "https://www.zigzag-jazzclub.berlin/program-mai/jibjune26-3pjnl",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "A-trane",
@@ -1882,7 +1310,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-presentsnils-wogram-root-70feat-hayden-chisholm-matt-penman-jochen-rueckert/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -1895,7 +1323,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy-kkx6e-7pzye-l43l6-9lzn2-zxfyt-3gyk6-f3wlh-ktyc4-jlbtg-e6jps",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "ZigZag",
@@ -1908,7 +1336,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/bwnarwjfpss3x6p-c38nm-ntfs4-hcxx7-95y6w-l9w8t-wde6s-5pf3y-wsfwm",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "Donau115",
@@ -1921,7 +1349,7 @@
     "url": "https://www.facebook.com/photo/?fbid=1629237932542727&set=gm.1532792951738317",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1778233284/vz0nltxbobcm6vshwa3a.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "Gretchen",
@@ -1934,7 +1362,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3621",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6ad1e6d41bcac_261209_Gretchen Picture.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -1947,7 +1375,7 @@
     "url": "https://huxleysneuewelt.de/event/2026-12-09-mighty-oaks",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "A-trane",
@@ -1960,7 +1388,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiertaki-takase-daniel-erdmanntimelesscd-release-enja-recordsfeat-fabiana-striffler-paul-erdmann-yuma-kruse-valeryia-dele/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -1973,7 +1401,7 @@
     "url": "https://b-flat-berlin.de/events/fm8nhbrs2fm45tx-zxf8x-rr9nj-dmt8r-7mnpr",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "Donau115",
@@ -1986,7 +1414,7 @@
     "url": "leifberger.wordpress.com",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1792496535/lsohmo5ggz13xtjnelay.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "Donau115",
@@ -1999,7 +1427,7 @@
     "url": "www.Johannes-Schleiermacher.de",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1792054038/vdbu8pt1qeg3leuly1ld.png",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "A-trane",
@@ -2012,7 +1440,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentierthinrich-franck30-jahre-immerichfeat-werner-neumann-claus-fischer-hardy-fischoetter/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -2025,7 +1453,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy-kkx6e-7pzye-l43l6-9lzn2-zxfyt-3gyk6-f3wlh-ktyc4-jlbtg-mb7w4",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "Donau115",
@@ -2038,7 +1466,7 @@
     "url": "https://www.facebook.com/events/904352819000250",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1778233985/z0kfnvxn860hvb8fpe3e.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -2051,7 +1479,7 @@
     "url": "https://huxleysneuewelt.de/event/2026-12-11-kwam-e",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "A-trane",
@@ -2059,12 +1487,12 @@
     "venue_tag": "jazz",
     "date": "2026-12-11",
     "time": "20:30",
-    "title": "LETZTEN PLÄTZE AN DER BAR-LAST SEATS LEFT AT THE BAR A-TRANE PRÄSENTIERT WEIHNACHTSZEIT TAG1: Atrin Madani & Band Annual Christmas Special Feat: Hila Kulik-Olaf Casimir-Marc Michel",
+    "title": "AUSVERKAUFT-SOLD OUT A-TRANE PRÄSENTIERT WEIHNACHTSZEIT TAG1: Atrin Madani & Band Annual Christmas Special Feat: Hila Kulik-Olaf Casimir-Marc Michel",
     "description": null,
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-weihnachtszeit-tag1atrin-madani-bandannual-christmas-specialfeat-hila-kulik-olaf-casimir-marc-michel/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -2077,7 +1505,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy-kkx6e-7pzye-l43l6-9lzn2-zxfyt-3gyk6-f3wlh-ktyc4-jlbtg-mb7w4-fx6sc",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "Gretchen",
@@ -2090,7 +1518,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3646",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6af31f9b0cd8b_Puro Barrio plain.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "ZigZag",
@@ -2103,7 +1531,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/djangomoze",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "Donau115",
@@ -2116,7 +1544,20 @@
     "url": "https://www.facebook.com/share/1CAS5L9TUW/",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1790922481/ritn3ars4hqnrwcsvzim.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
+  },
+  {
+    "venue": "A-trane",
+    "venue_slug": "atrane",
+    "venue_tag": "jazz",
+    "date": "2026-12-12",
+    "time": "17:30",
+    "title": "ZUSATZKONZERT-EXTRA CONCERT A-TRANE PRÄSENTIERT WEIHNACHTSZEIT TAG1: Atrin Madani & Band Annual Christmas Special Feat: Hila Kulik-Olaf Casimir-Marc Michel",
+    "description": null,
+    "url": "https://a-trane.de/Events-Directory/zusatzkonzert-extra-concerta-trane-praesentiert-weihnachtszeit-tag1atrin-madani-bandannual-christmas-specialfeat-hila-kulik-olaf-casimir-marc-michel/",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -2129,7 +1570,7 @@
     "url": "https://huxleysneuewelt.de/event/2026-12-12-laing",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "A-trane",
@@ -2137,12 +1578,12 @@
     "venue_tag": "jazz",
     "date": "2026-12-12",
     "time": "20:30",
-    "title": "LETZTEN PLÄTZE AN DER BAR-LAST SEATS LEFT AT THE BAR A-TRANE PRÄSENTIERT WEIHNACHTSZEIT TAG2: Atrin Madani & Band Annual Christmas Special Feat: Hila Kulik-Alexander Ruess-Olaf Casimir-Marc Michel",
+    "title": "AUSVERKAUFT-SOLD OUT A-TRANE PRÄSENTIERT WEIHNACHTSZEIT TAG2: Atrin Madani & Band Annual Christmas Special Feat: Hila Kulik-Alexander Ruess-Olaf Casimir-Marc Michel",
     "description": null,
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-weihnachtszeit-tag2atrin-madani-bandannual-christmas-specialfeat-hila-kulik-alexander-ruess-olaf-casimir-marc-michel/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -2155,7 +1596,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy-kkx6e-7pzye-l43l6-9lzn2-zxfyt-3gyk6-f3wlh-ktyc4-jlbtg-mb7w4-fx6sc-cxa2f",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "Gretchen",
@@ -2168,7 +1609,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3623",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6ad7271bd4629_261212_unshaved.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Donau115",
@@ -2181,7 +1622,7 @@
     "url": "https://leifberger.wordpress.com",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1792496591/ov7jdsyefs0kagswlac6.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "Gretchen",
@@ -2194,7 +1635,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3503",
     "image_url": "https://www.gretchen-club.de/bilder_upload/69fc5558d4d00_260527_Sly5thAve_by David Myers_Koka_331x273.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -2207,7 +1648,7 @@
     "url": "https://huxleysneuewelt.de/event/2026-12-13-dayseeker",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "B-Flat",
@@ -2220,7 +1661,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy-kkx6e-7pzye-l43l6-9lzn2-zxfyt-3gyk6-f3wlh-ktyc4-jlbtg-mb7w4-fx6sc-cxa2f-whh6z",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "A-trane",
@@ -2233,7 +1674,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiertandreas-schmidt-friendsheute-mit-175/",
     "image_url": null,
     "price": "Free",
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "Gretchen",
@@ -2246,7 +1687,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3573",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6a70a3bfac478_261215_Alexandre Ollier.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -2259,7 +1700,7 @@
     "url": "https://huxleysneuewelt.de/event/2026-12-15-charity-salsa-benefiz-konzert-conexion-plus-band-und-la-melodica-orquesta",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "A-trane",
@@ -2272,7 +1713,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-day1shuteen-nilswith-friendsfeat-roni-eytan-luca-zambito-sebastian-wolfgruber/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -2285,7 +1726,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy-kkx6e-7pzye-l43l6-9lzn2-zxfyt-3gyk6-f3wlh-ktyc4-jlbtg-mb7w4-fx6sc-cxa2f-whh6z-c33fg",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "ZigZag",
@@ -2298,7 +1739,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/bwnarwjfpss3x6p-c38nm-ntfs4-hcxx7-95y6w-nh5lr-4269t",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "Donau115",
@@ -2311,7 +1752,7 @@
     "url": "https://www.facebook.com/photo/?fbid=1629237932542727&set=gm.1532792951738317",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1778233284/vz0nltxbobcm6vshwa3a.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -2324,7 +1765,7 @@
     "url": "https://huxleysneuewelt.de/event/2026-12-16-azet",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "A-trane",
@@ -2337,7 +1778,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-day2shuteen-nilswith-friendsfeat-roni-eytan-luca-zambito-sebastian-wolfgruber/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -2350,7 +1791,7 @@
     "url": "https://b-flat-berlin.de/events/fm8nhbrs2fm45tx-zxf8x-rr9nj-dmt8r-7mnpr-58gf6",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "ZigZag",
@@ -2363,7 +1804,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/emsmi262",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "Donau115",
@@ -2376,7 +1817,20 @@
     "url": "https://donau115.de/",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1793270527/ljrnoonblakgazc0ac04.webp",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
+  },
+  {
+    "venue": "Gretchen",
+    "venue_slug": "gretchen",
+    "venue_tag": "electronic",
+    "date": "2026-12-17",
+    "time": "19:30",
+    "title": "Gotobeat & 7alent Scout present: SILOÉ",
+    "description": null,
+    "url": "https://www.gretchen-club.de/detail.php?id=3544",
+    "image_url": "https://www.gretchen-club.de/bilder_upload/6a390a0706a27_vorlage website.jpg",
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "A-trane",
@@ -2389,7 +1843,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-christmas-tag1weihnachtlich-besinnliches-mitthomas-quasthofffeat-rolf-zielke-peter-weniger-olaf-casimir-thomas-alkier/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -2402,7 +1856,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy-kkx6e-7pzye-l43l6-9lzn2-zxfyt-3gyk6-f3wlh-ktyc4-jlbtg-mb7w4-fx6sc-cxa2f-whh6z-c33fg-m4487",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "ZigZag",
@@ -2415,7 +1869,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/tolyqyn26",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "Donau115",
@@ -2428,20 +1882,7 @@
     "url": "https://www.facebook.com/events/904352819000250",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1778233985/z0kfnvxn860hvb8fpe3e.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
-  },
-  {
-    "venue": "Gretchen",
-    "venue_slug": "gretchen",
-    "venue_tag": "electronic",
-    "date": "2026-12-17",
-    "time": null,
-    "title": "Gotobeat & 7alent Scout present: SILOÉ",
-    "description": null,
-    "url": "https://www.gretchen-club.de/detail.php?id=3544",
-    "image_url": "https://www.gretchen-club.de/bilder_upload/6a390a0706a27_vorlage website.jpg",
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "A-trane",
@@ -2454,7 +1895,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-christmas-tag2weihnachtlich-besinnliches-mitthomas-quasthofffeat-rolf-zielke-peter-weniger-olaf-casimir-thomas-alkier/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -2467,7 +1908,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy-kkx6e-7pzye-l43l6-9lzn2-zxfyt-3gyk6-f3wlh-ktyc4-jlbtg-mb7w4-fx6sc-cxa2f-whh6z-c33fg-m4487-nj42x",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "Gretchen",
@@ -2480,7 +1921,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3584",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6af58ec67d479_2612deep medi.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "ZigZag",
@@ -2493,7 +1934,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/defne40",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "Donau115",
@@ -2506,7 +1947,7 @@
     "url": "https://donau115.de/",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1793005692/npswx2eldyajebrmvnce.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -2519,7 +1960,7 @@
     "url": "https://huxleysneuewelt.de/event/2026-12-19-orgis-weihnachtsshow",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "A-trane",
@@ -2532,7 +1973,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-christmas-day3weihnachtlich-besinnliches-mitthomas-quasthofffeat-rolf-zielke-peter-weniger-olaf-casimir-thomas-alkiermeets-the-shawn-wolf-shawn-grocott-wolfga/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -2545,7 +1986,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy-kkx6e-7pzye-l43l6-9lzn2-zxfyt-3gyk6-f3wlh-ktyc4-jlbtg-mb7w4-fx6sc-cxa2f-whh6z-c33fg-m4487-nj42x-dhj6f",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "Gretchen",
@@ -2558,7 +1999,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3643",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6af1e28d14f26_afrohaus.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "ZigZag",
@@ -2571,7 +2012,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/steviesca",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "Donau115",
@@ -2584,7 +2025,7 @@
     "url": "https://www.facebook.com/profile.php?id=100009563141475",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1780837701/xt60fmq5lkabobmtb3kb.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "A-trane",
@@ -2597,7 +2038,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-christmas-tag4weihnachtlich-besinnliches-mitthomas-quasthofffeat-rolf-zielke-peter-weniger-olaf-casimir-thomas-alkiermeets-the-shawn-wolf-shawn-grocott-wolfga/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -2610,7 +2051,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy-kkx6e-7pzye-l43l6-9lzn2-zxfyt-3gyk6-f3wlh-ktyc4-jlbtg-mb7w4-fx6sc-cxa2f-whh6z-c33fg-m4487-nj42x-dhj6f-mwhz5",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "Donau115",
@@ -2623,7 +2064,7 @@
     "url": "https://www.facebook.com/LauraVeirs/",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1783701524/mnmgh30fdmfkpjbnowca.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "A-trane",
@@ -2636,7 +2077,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiertandreas-schmidt-friendsheute-mit-176/",
     "image_url": null,
     "price": "Free",
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "A-trane",
@@ -2649,7 +2090,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-presents-christmas-special-day1ernst-biers-little-shop-of-jazzfeat-christoph-adams-pepe-berns-2/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -2662,7 +2103,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy-kkx6e-7pzye-l43l6-9lzn2-zxfyt-3gyk6-f3wlh-ktyc4-jlbtg-mb7w4-fx6sc-cxa2f-whh6z-c33fg-m4487-nj42x-dhj6f-mwhz5-h94kw",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "ZigZag",
@@ -2675,7 +2116,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/bwnarwjfpss3x6p-c38nm-ntfs4-hcxx7-95y6w-l9w8t-8mttw-t32n4-5rk8x",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "A-trane",
@@ -2688,7 +2129,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-presents-christmas-special-day2ernst-biers-little-shop-of-jazzfeat-christoph-adams-pepe-berns-2/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -2701,7 +2142,7 @@
     "url": "https://b-flat-berlin.de/events/fm8nhbrs2fm45tx-zxf8x-rr9nj-dmt8r-7mnpr-58gf6-fraf8",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "A-trane",
@@ -2714,7 +2155,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-day1ernst-bier-new-triotriplefeat-christian-mueller-tal-arditi/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "A-trane",
@@ -2727,7 +2168,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-day2ernst-bier-new-triotriplefeat-tal-arditi-christian-mueller/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -2740,7 +2181,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy-kkx6e-7pzye-l43l6-9lzn2-zxfyt-3gyk6-f3wlh-ktyc4-jlbtg-mb7w4-fx6sc-cxa2f-whh6z-c33fg-m4487-nj42x-dhj6f-mwhz5-h94kw-ndws5",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "ZigZag",
@@ -2753,7 +2194,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/cappucii",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "A-trane",
@@ -2766,7 +2207,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-day3ernst-bier-new-triotriplefeat-tal-arditi-christian-mueller/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "B-Flat",
@@ -2779,7 +2220,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy-kkx6e-7pzye-l43l6-9lzn2-zxfyt-3gyk6-f3wlh-ktyc4-jlbtg-mb7w4-fx6sc-cxa2f-whh6z-c33fg-m4487-nj42x-dhj6f-mwhz5-h94kw-ndws5-r2lzf",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "A-trane",
@@ -2792,7 +2233,20 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-presents-christmas-special-day1ernst-biers-unity5feat-regis-molina-kelvin-sholar-charles-sammons-kevin-burrell-2/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
+  },
+  {
+    "venue": "B-Flat",
+    "venue_slug": "bflat",
+    "venue_tag": "jazz",
+    "date": "2026-12-28",
+    "time": "21:00",
+    "title": "Jacqueline Boulanger & Band - “Reach out”",
+    "description": null,
+    "url": "https://b-flat-berlin.de/events/gyb4lhmmebe89bd",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "A-trane",
@@ -2805,7 +2259,20 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-presents-christmas-special-day2ernst-biers-unity5feat-regis-molina-kelvin-sholar-charles-sammons-kevin-burrell-2/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
+  },
+  {
+    "venue": "B-Flat",
+    "venue_slug": "bflat",
+    "venue_tag": "jazz",
+    "date": "2026-12-29",
+    "time": "21:00",
+    "title": "Jonathan Zielke “Zeltlager” Quartett Release-Tour",
+    "description": null,
+    "url": "https://b-flat-berlin.de/events/gyb4lhmmebe89bd-5m6z2",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "ZigZag",
@@ -2818,7 +2285,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/bwnarwjfpss3x6p-c38nm-ntfs4-hcxx7-lma26-3g79a-kbx6t-4dapt",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "A-trane",
@@ -2831,7 +2298,20 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-presents-christmas-special-day3ernst-biers-unity5feat-regis-molina-kelvin-sholar-charles-sammons-kevin-burrell-2/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
+  },
+  {
+    "venue": "B-Flat",
+    "venue_slug": "bflat",
+    "venue_tag": "jazz",
+    "date": "2026-12-30",
+    "time": "21:00",
+    "title": "Emily Intsiful Band DENIM",
+    "description": null,
+    "url": "https://b-flat-berlin.de/events/gyb4lhmmebe89bd-5m6z2-wedje",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "ZigZag",
@@ -2844,7 +2324,20 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/mattikleinsoul26",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
+  },
+  {
+    "venue": "B-Flat",
+    "venue_slug": "bflat",
+    "venue_tag": "jazz",
+    "date": "2026-12-31",
+    "time": "21:00",
+    "title": "Emily Intsiful Band DENIM (Kopie)",
+    "description": null,
+    "url": "https://b-flat-berlin.de/events/gyb4lhmmebe89bd-5m6z2-wedje-4dnbg",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "ZigZag",
@@ -2857,7 +2350,20 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/mikerussellsilv242323",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
+  },
+  {
+    "venue": "B-Flat",
+    "venue_slug": "bflat",
+    "venue_tag": "jazz",
+    "date": "2027-01-01",
+    "time": "21:00",
+    "title": "Amanda Mae Neujahrs Quartet",
+    "description": null,
+    "url": "https://b-flat-berlin.de/events/gyb4lhmmebe89bd-5m6z2-wedje-4dnbg-mxp3y",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "A-trane",
@@ -2870,7 +2376,20 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-the-first-new-year-concert-2027fuasi-abdul-khaliqjourney-to-the-sourcefeat-fuasi-abdul-khaliq-rolf-zielke-maximilian-hughes-kenny-martin/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
+  },
+  {
+    "venue": "B-Flat",
+    "venue_slug": "bflat",
+    "venue_tag": "jazz",
+    "date": "2027-01-02",
+    "time": "21:00",
+    "title": "The „B-flat All-Stars“ present Ken Norris",
+    "description": null,
+    "url": "https://b-flat-berlin.de/events/gyb4lhmmebe89bd-5m6z2-wedje-4dnbg-mxp3y-bey4e",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "A-trane",
@@ -2883,7 +2402,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-the-first-new-year-concert-2027fuasi-abdul-khaliqjourney-to-the-sourcefeat-fuasi-abdul-khaliq-rolf-zielke-maximilian-hughes-kenny-martinback-again-by-popular-demand/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "ZigZag",
@@ -2896,7 +2415,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/bwnarwjfpss3x6p-c38nm-ntfs4-hcxx7-95y6w-l9w8t-wde6s-5pf3y-rrr96-mr8rp",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "Donau115",
@@ -2909,7 +2428,7 @@
     "url": "https://www.facebook.com/share/1J2TaCDHSe/?mibextid=wwXIfr",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1792078053/p9xyhhxw2fgh1fofhfo3.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "A-trane",
@@ -2922,7 +2441,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-the-new-year-tradition-concert-day1-artist-in-residence-jeremy-sassoontoday-with-trio-feat-carsten-schmelzer-michael-kersting/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "A-trane",
@@ -2935,7 +2454,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-the-new-year-tradition-concert-day2-artist-in-residence-jeremy-sassoontoday-trio-feat-bjoern-werra-michael-kerstingspecial-guest-florian-menzel/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "A-trane",
@@ -2948,7 +2467,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-the-new-year-tradition-concert-day3-artist-in-residence-jeremy-sassoontoday-trio-feat-bjoern-werra-michael-kerstingspecial-guest-markus-ehrlich/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "Gretchen",
@@ -2961,7 +2480,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3636",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6af1e8a6354c4_girlstown.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "ZigZag",
@@ -2974,7 +2493,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/backy27",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -2987,7 +2506,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-01-11-u-d-o",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "A-trane",
@@ -3000,7 +2519,20 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiertandreas-schmidt-friendsheute-mit-178/",
     "image_url": null,
     "price": "Free",
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
+  },
+  {
+    "venue": "A-trane",
+    "venue_slug": "atrane",
+    "venue_tag": "jazz",
+    "date": "2027-01-12",
+    "time": "20:30",
+    "title": "A-TRANE PRÄSENTIERT: \"STUDENTS LIVE\" IN ZUSAMMENARBEIT MIT: UdK & JIB TWO CONCERTS ONE NIGHT HEUTE MIT: JIB-«Rosa, Rosa, Rosa» UdK-ANTONINA«OKTETT»",
+    "description": null,
+    "url": "https://a-trane.de/Events-Directory/a-trane-praesentiertstudents-livein-zusammenarbeit-mit-udk-jibtwo-concerts-one-nightheute-mit-jib-rosa-rosa-rosaudk-antoninaoktett/",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "ZigZag",
@@ -3013,7 +2545,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/bwnarwjfpss3x6p-c38nm-ntfs4-hcxx7-95y6w-l9w8t-8mttw-t32n4-mntxw",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "A-trane",
@@ -3026,7 +2558,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiertpeter-weniger-hubert-nusscolourfishalbum-release-concert/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "ZigZag",
@@ -3039,7 +2571,20 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/lfields",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
+  },
+  {
+    "venue": "A-trane",
+    "venue_slug": "atrane",
+    "venue_tag": "jazz",
+    "date": "2027-01-15",
+    "time": "20:30",
+    "title": "A-TRANE PRÄSENTIERT DAY1: DAVID HAYNES AND FRIENDS NEW YEAR SOUL SPECIAL «DAVID HAYNES GOES INSTRUMENTAL» SPECIAL GUEST: WILL JACOBS FEAT: Paul Andrews-Max Bahr-Joshua-Benny Jud",
+    "description": null,
+    "url": "https://a-trane.de/Events-Directory/a-trane-praesentiertdavid-haynes-and-friends-new-year-soul-specialdavid-haynes-goes-instrumentalspecial-guest-will-jacobsfeat-paul-andrews-max-bahr-joshua-benny-jud/",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "ZigZag",
@@ -3052,7 +2597,20 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/arcdaqui",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
+  },
+  {
+    "venue": "A-trane",
+    "venue_slug": "atrane",
+    "venue_tag": "jazz",
+    "date": "2027-01-16",
+    "time": "20:30",
+    "title": "A-TRANE PRÄSENTIERT DAY2: DAVID HAYNES AND FRIENDS NEW YEAR SOUL SPECIAL «DAVID HAYNES GOES INSTRUMENTAL» SPECIAL GUEST: WILL JACOBS FEAT: Paul Andrews-Max Bahr-Joshua-Benny Jud",
+    "description": null,
+    "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-day2david-haynes-and-friends-new-year-soul-specialdavid-haynes-goes-instrumentalspecial-guest-will-jacobsfeat-paul-andrews-max-bahr-joshua-benny-jud/",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "Gretchen",
@@ -3060,12 +2618,12 @@
     "venue_tag": "electronic",
     "date": "2027-01-16",
     "time": "23:30",
-    "title": "Recycle: MEATLHEADZ Berlin ft. DILLINJA, J MAJIK & ANT TC1",
+    "title": "Recycle: METALHEADZ Blue Note Sessions ft. DJ STORM, J MAJIK & ANT TC1",
     "description": null,
     "url": "https://www.gretchen-club.de/detail.php?id=3624",
-    "image_url": "https://www.gretchen-club.de/bilder_upload/6ad883bf1d0d6_270116_Metalheadz.jpg",
+    "image_url": "https://www.gretchen-club.de/bilder_upload/6afef5288bdd2_270116_Metalheadz.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "A-trane",
@@ -3078,7 +2636,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiertandreas-schmidt-friendsheute-mit-179/",
     "image_url": null,
     "price": "Free",
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3091,7 +2649,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-01-19-anne-clark-band",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "ZigZag",
@@ -3104,7 +2662,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/bwnarwjfpss3x6p-c38nm-ntfs4-hcxx7-lma26-3g79a-kbx6t-mewna",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "A-trane",
@@ -3117,7 +2675,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiertmorello-francel-fallerlets-getzmusic-for-easy-living/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "A-trane",
@@ -3130,7 +2688,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentierthamilton-sasse-goldsbyconversationsjazzjazz-records-album-release-concertfeat-scott-hamilton-martin-sasse-john-goldsby/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "Gretchen",
@@ -3143,7 +2701,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3594",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6a9fda938722a_vorlage website.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3156,7 +2714,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-01-24-amorphis",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Donau115",
@@ -3169,7 +2727,7 @@
     "url": "https://www.facebook.com/thomasmacmillanmusic",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1788883102/g9xzvbcifcr3ozjfwzae.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "A-trane",
@@ -3182,7 +2740,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiertandreas-schmidt-friendsheute-mit-180/",
     "image_url": null,
     "price": "Free",
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3195,7 +2753,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-01-26-cascada",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "A-trane",
@@ -3208,7 +2766,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiertjorge-rossy-vibes-quartet11-yearsclap-your-hands-recording-album-berlin-release-concertfeat-milena-casado-robert-landfermann-cornelia-nilsson/",
     "image_url": null,
     "price": "Free",
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "ZigZag",
@@ -3221,7 +2779,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/bwnarwjfpss3x6p-c38nm-ntfs4-hcxx7-95y6w-nh5lr-4269t-kx4n4",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3234,7 +2792,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-01-27-levin-liam",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Gretchen",
@@ -3247,7 +2805,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3591",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6a9ead7b5882b_270128_Touring_by-Constantin Mirbach_T4G.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3260,7 +2818,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-01-28-isaiah-rashad",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "ZigZag",
@@ -3273,7 +2831,7 @@
     "url": "https://www.zigzag-jazzclub.berlin/program-mai/waaan",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.144265+00:00"
+    "scraped_at": "2026-11-22T14:57:27.961563+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3286,7 +2844,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-01-29-killerpilze",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "A-trane",
@@ -3299,7 +2857,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-blues-day1jc-dook-back-at-a-traneblues-with-a-bangfeat-till-sahm-leon-schurz-marlon-browden/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "Gretchen",
@@ -3312,7 +2870,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3583",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Gretchen",
@@ -3325,7 +2883,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3601",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6ab0f0c483f32_vorlage website.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3338,7 +2896,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-01-30-zate",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "A-trane",
@@ -3351,7 +2909,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-blues-day2jc-dook-back-at-a-traneblues-with-a-bangfeat-till-sahm-leon-schurz-marlon-browden/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "A-trane",
@@ -3364,7 +2922,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiertcaro-trischler-triowhen-you-know-you-knowfeat-ulf-kleiner-max-jentzen/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "Gretchen",
@@ -3377,7 +2935,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3639",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6af182a12d8e4_270131_Mocky LA Meets Berlin Jam_FelixZimmermann_T4G.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3390,7 +2948,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-01-31-get-well-soon",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3403,7 +2961,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-02-02-adela",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3416,7 +2974,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-02-04-jesse-welles",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "A-trane",
@@ -3429,7 +2987,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-presents-night1-powered-by-veltinscosmo-kleinlive-recording-concerts-for-an-albumfour-nights-four-drummercelebrating-20-years-musicfeat-today-tom-glaser-with-ruben-grosse-tini-thomsen-marc/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "Gretchen",
@@ -3442,7 +3000,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3615",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6ac5fbe953685_270205_Omasta_by-Jdrek Maczugowski_1080x1080_T4G.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3455,7 +3013,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-02-05-og-lu",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "A-trane",
@@ -3468,7 +3026,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-presents-night1-powered-by-veltinscosmo-kleinlive-recording-concerts-for-an-albumfour-nights-four-drummercelebrating-20-years-musicfeat-today-felix-lehrmann-with-ruben-grosse-tini-thomsen-m/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3481,7 +3039,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-02-06-hollywood-undead",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Gretchen",
@@ -3494,7 +3052,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3600",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6aa927c59645d_270206_carolina Deslandes_suspectmemories.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "A-trane",
@@ -3507,7 +3065,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-presents-night3-powered-by-veltinscosmo-kleinlive-recording-concerts-for-an-albumfour-nights-four-drummercelebrating-20-years-musicfeat-today-jost-nickel-with-ruben-grosse-tini-thomsen-marc/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "Gretchen",
@@ -3520,7 +3078,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3637",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6aec4bef394f4_270207_One Night for Dilla.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "A-trane",
@@ -3533,7 +3091,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-presents-night3-powered-by-veltinscosmo-kleinlive-recording-concerts-for-an-albumfour-nights-four-drummercelebrating-20-years-musicfeat-today-christin-neddens-with-ruben-grosse-tini-thomsen/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3546,7 +3104,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-02-07-basement",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3559,7 +3117,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-02-09-frankie-stew-and-harvey-gunn",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Gretchen",
@@ -3572,7 +3130,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3617",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Gretchen",
@@ -3585,7 +3143,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3589",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6a97da8843192_vorlage website.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Gretchen",
@@ -3598,7 +3156,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3608",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6aba60c911219_270213_Clap Your Hands Say Yeah - by Matt Barrick copy.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "A-trane",
@@ -3611,7 +3169,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiertdesney-baileys-des-livesoulful-house-meets-jazzfeat-helmut-bruger-carmelo-leotta-jan-trojanowskispecial-guest-omri-abramov/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3624,7 +3182,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-02-17-masego",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Gretchen",
@@ -3637,7 +3195,20 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3593",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6a9fc000c2360_270219_Los Bitchos_.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
+  },
+  {
+    "venue": "Gretchen",
+    "venue_slug": "gretchen",
+    "venue_tag": "electronic",
+    "date": "2027-02-19",
+    "time": "23:59",
+    "title": "IVY LAB - Farewell Tour",
+    "description": null,
+    "url": "https://www.gretchen-club.de/detail.php?id=3655",
+    "image_url": "https://www.gretchen-club.de/bilder_upload/6afeed392c90a_270219_Ivy Lab Kopie_T4G.jpg",
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3650,7 +3221,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-02-20-cameron-whitcomb",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Gretchen",
@@ -3663,7 +3234,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3580",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6a7c2c144c3a9_270221_FlexFab_Manu Kann_T4G_Credits_SB.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Gretchen",
@@ -3676,7 +3247,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3609",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Donau115",
@@ -3689,7 +3260,7 @@
     "url": "https://donau115.de/",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1792593352/twabrjyjcs5c9f0eofya.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "Gretchen",
@@ -3702,7 +3273,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3604",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6ab4e97590c62_270225_Ana Lua Caiano_Credits_Tiago Nuno.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Gretchen",
@@ -3715,7 +3286,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3611",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6ac371d688b10_270226_DRAMA_by_Zain Kazmi _T4G.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3728,7 +3299,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-02-26-michelle-gurevich",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "A-trane",
@@ -3741,7 +3312,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-day1matti-klein-soul-triobouncing-in-soulversefeat-lars-dieterich-andre-seidel/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "Gretchen",
@@ -3754,7 +3325,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3612",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6abccbfa0359d_270227_Tutti Bounce__paulin_pintsch_T4G.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3767,7 +3338,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-02-27-trentemoller",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "A-trane",
@@ -3780,7 +3351,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-day2matti-klein-soul-triobouncing-in-soulversefeat-lars-dieterich-andre-seidel/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3793,7 +3364,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-03-02-emeli-sande",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Gretchen",
@@ -3806,7 +3377,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3505",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6a02de0ba7d35_270303_The Next Movenent_by Ren Mosele.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3819,7 +3390,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-03-03-madeline-juno",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Donau115",
@@ -3832,7 +3403,20 @@
     "url": "https://donau115.de/",
     "image_url": "https://res.cloudinary.com/dci7i3mni/image/upload/v1792313773/gbvh9nqus8wmpeaqcin5.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.181925+00:00"
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
+  },
+  {
+    "venue": "Gretchen",
+    "venue_slug": "gretchen",
+    "venue_tag": "electronic",
+    "date": "2027-03-04",
+    "time": "19:30",
+    "title": "BUTCHER BROWN",
+    "description": null,
+    "url": "https://www.gretchen-club.de/detail.php?id=3653",
+    "image_url": "https://www.gretchen-club.de/bilder_upload/6afc5b124359d_270304_Butcher Brown_Credit-Jacky Flav_T4G.jpg",
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3845,7 +3429,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-03-04-blanco-white",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Gretchen",
@@ -3858,7 +3442,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3610",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6abb8293326ed_270305_Hollywood.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3871,7 +3455,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-03-05-la-roux",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "A-trane",
@@ -3884,7 +3468,7 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-day1stephanie-lottermoserubuntu-balance-of-soulsnew-album-release-presentationfeat-maik-schott-robert-schulenbuirg-felix-lehrmann/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "Gretchen",
@@ -3897,7 +3481,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3421",
     "image_url": "https://www.gretchen-club.de/bilder_upload/697b66753fae2_270306_PrezidentJonathan_Blumendeller.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3910,7 +3494,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-03-06-mr-hurley-und-die-pulveraffen",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "A-trane",
@@ -3923,7 +3507,20 @@
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-day1stephanie-lottermoserubuntu-balance-of-soulsnew-album-release-presentationfeat-maik-schott-robert-schulenbuirg-felix-lehrmann-2/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
+  },
+  {
+    "venue": "Gretchen",
+    "venue_slug": "gretchen",
+    "venue_tag": "electronic",
+    "date": "2027-03-07",
+    "time": "19:00",
+    "title": "JENSEITS VON NELKEN UND PRALINEN Festival 2027",
+    "description": null,
+    "url": "https://www.gretchen-club.de/detail.php?id=3651",
+    "image_url": "https://www.gretchen-club.de/bilder_upload/6afc1b6dc7b0c_270307_JVNUP.jpg",
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Gretchen",
@@ -3936,7 +3533,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3644",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6af2f886c291d_270308_jazzbois_photo-credit-Marton Szabo.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3949,7 +3546,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-03-09-delta-goodrem",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3962,7 +3559,7 @@
     "url": "https://huxleysneuewelt.de/event/9740",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Gretchen",
@@ -3975,7 +3572,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3634",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -3988,7 +3585,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-03-11-cult-of-luna",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Gretchen",
@@ -4001,7 +3598,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3590",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Gretchen",
@@ -4014,7 +3611,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3625",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6ad8b515e4b53_vorlage website.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4027,7 +3624,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-03-12-scorpion-gang",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4040,7 +3637,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-03-13-oskar-med-k",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Gretchen",
@@ -4053,7 +3650,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3626",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6ad9f70462bfa_270314_Orchestra Baobab_EventStart.png",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4066,7 +3663,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-03-14-die-drei-und-der-seltsame-wecker",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Gretchen",
@@ -4079,7 +3676,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3533",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6a22becdb579e_270317_Syd Matters_1080x1350.png",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4092,7 +3689,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-03-17-paulwetz",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4105,7 +3702,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-03-18-palaye-royale",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4118,7 +3715,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-03-19-kakkmaddafakka",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Gretchen",
@@ -4131,7 +3728,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3635",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6aeaef2cd4619_scruffberlinMAR2027 SQUARE_ONLINE copy-01.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4144,7 +3741,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-03-20-eivor",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4157,7 +3754,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-03-21-carpenter-brut",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4170,7 +3767,20 @@
     "url": "https://huxleysneuewelt.de/event/2027-03-22-saxon",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
+  },
+  {
+    "venue": "Gretchen",
+    "venue_slug": "gretchen",
+    "venue_tag": "electronic",
+    "date": "2027-03-24",
+    "time": "19:30",
+    "title": "JOHN CARROLL KIRBY - Piano Works Europe Tour 2027",
+    "description": null,
+    "url": "https://www.gretchen-club.de/detail.php?id=3656",
+    "image_url": "https://www.gretchen-club.de/bilder_upload/6afed917b8680_270324_John Carrol Kirby_Credits-Sela Shiloni.jpg",
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Gretchen",
@@ -4183,7 +3793,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3599",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6aa7dd7ad59a4_270326_Testosterone.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4196,7 +3806,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-03-27-pascow",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "A-trane",
@@ -4204,12 +3814,12 @@
     "venue_tag": "jazz",
     "date": "2027-03-28",
     "time": "20:30",
-    "title": "A-TRANE PRÄSENTIERT DAY1: DOMINIC MILLER ON TOUR 2027 «Diana» ECM RECORDS NEW ALBUM PRESENTATION FEAT: Thomas Stieger-Nicolas Viccaro-Santiago Arias",
+    "title": "A-TRANE PRÄSENTIERT AM OSTERSONNTAG: DOMINIC MILLER ON TOUR 2027 «Diana» ECM RECORDS NEW ALBUM PRESENTATION FEAT: Thomas Stieger-Nicolas Viccaro-Santiago Arias",
     "description": null,
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-day1dominic-miller-on-tour-2027dianaecm-records-new-album-presentationfeat-thomas-stieger-nicolas-viccaro-santiago-arias/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "Gretchen",
@@ -4222,7 +3832,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3613",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6ac4a719f109b_270329_Gondwana presents_Header_EventStart.png",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "A-trane",
@@ -4230,12 +3840,12 @@
     "venue_tag": "jazz",
     "date": "2027-03-29",
     "time": "20:30",
-    "title": "A-TRANE PRÄSENTIERT DAY2: DOMINIC MILLER ON TOUR 2027 «Diana» ECM RECORDS NEW ALBUM PRESENTATION FEAT: Thomas Stieger-Nicolas Viccaro-Santiago Arias",
+    "title": "A-TRANE PRÄSENTIERT AM OSTERMONTAG: DOMINIC MILLER ON TOUR 2027 «Diana» ECM RECORDS NEW ALBUM PRESENTATION FEAT: Thomas Stieger-Nicolas Viccaro-Santiago Arias",
     "description": null,
     "url": "https://a-trane.de/Events-Directory/a-trane-praesentiert-day2dominic-miller-on-tour-2027dianaecm-records-new-album-presentationfeat-thomas-stieger-nicolas-viccaro-santiago-arias/",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:28.236624+00:00"
+    "scraped_at": "2026-11-22T14:57:28.800481+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4248,7 +3858,20 @@
     "url": "https://huxleysneuewelt.de/event/2027-03-31-jordan-rakei-2",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
+  },
+  {
+    "venue": "Gretchen",
+    "venue_slug": "gretchen",
+    "venue_tag": "electronic",
+    "date": "2027-04-02",
+    "time": "19:00",
+    "title": "Trinity presents: PARIS JACKSON -Happiest Day of My Life Tour",
+    "description": null,
+    "url": "https://www.gretchen-club.de/detail.php?id=3649",
+    "image_url": "https://www.gretchen-club.de/bilder_upload/6af707f5295f8_vorlage website.jpg",
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Gretchen",
@@ -4261,7 +3884,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3627",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6adf0dc85931e_270402_Acid Arab-Huxleys_T4G_Credits-JulienMignot.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4274,7 +3897,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-04-02-gretchen-pres-acid-arab-live",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4287,7 +3910,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-04-03-razz",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4300,7 +3923,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-04-08-the-cinematic-orchestra",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Gretchen",
@@ -4313,7 +3936,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3630",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4326,7 +3949,20 @@
     "url": "https://huxleysneuewelt.de/event/2027-04-09-nouvelle-vague",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
+  },
+  {
+    "venue": "Donau115",
+    "venue_slug": "donau115",
+    "venue_tag": "bar",
+    "date": "2027-04-09",
+    "time": null,
+    "title": "Eldar Tsalikov Quartet",
+    "description": null,
+    "url": "https://donau115.de/",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.535521+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4339,7 +3975,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-04-10-leony",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Gretchen",
@@ -4352,7 +3988,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3638",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6aedb11af0cb8_270411_Islandman_T4G_Credits-Yeim Koal Byk.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4365,7 +4001,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-04-11-buntspecht",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4378,7 +4014,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-04-12-monet192",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4391,7 +4027,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-04-14-monatik",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4404,7 +4040,20 @@
     "url": "https://huxleysneuewelt.de/event/2027-04-15-raum27",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
+  },
+  {
+    "venue": "Gretchen",
+    "venue_slug": "gretchen",
+    "venue_tag": "electronic",
+    "date": "2027-04-16",
+    "time": "19:30",
+    "title": "JEMBAA GROOVE",
+    "description": null,
+    "url": "https://www.gretchen-club.de/detail.php?id=3650",
+    "image_url": "https://www.gretchen-club.de/bilder_upload/6afb09e8b452b_270416_Jembaa Groove_Credits-Enoch Kwadzo Osei_T4G.jpg",
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4417,7 +4066,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-04-17-dragonforce",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Gretchen",
@@ -4430,7 +4079,20 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3645",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6af30452d66ee_270419_TILAR  Florian Nielsen_T4G.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
+  },
+  {
+    "venue": "Huxley Neue Welt",
+    "venue_slug": "huxley",
+    "venue_tag": "live",
+    "date": "2027-04-21",
+    "time": "20:00",
+    "title": "NINAJIRACHI",
+    "description": null,
+    "url": "https://huxleysneuewelt.de/event/2027-04-21-ninajirachi",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4443,7 +4105,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-04-22-cave",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Gretchen",
@@ -4456,7 +4118,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3633",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Gretchen",
@@ -4469,7 +4131,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3496",
     "image_url": "https://www.gretchen-club.de/bilder_upload/69f1f8c070e31_270424_Xabi_Jelly Hicke.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4482,7 +4144,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-04-24-waving-the-guns",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4495,7 +4157,33 @@
     "url": "https://huxleysneuewelt.de/event/2027-04-25-remode",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
+  },
+  {
+    "venue": "Gretchen",
+    "venue_slug": "gretchen",
+    "venue_tag": "electronic",
+    "date": "2027-04-27",
+    "time": "19:30",
+    "title": "SHARON MANSUR TRIO",
+    "description": null,
+    "url": "https://www.gretchen-club.de/detail.php?id=3657",
+    "image_url": "https://www.gretchen-club.de/bilder_upload/6aff0714e7803_270427_Sharon_Mansur_(c)_ACT_Gabriel_Baharlia_T4G.jpg",
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
+  },
+  {
+    "venue": "Huxley Neue Welt",
+    "venue_slug": "huxley",
+    "venue_tag": "live",
+    "date": "2027-04-27",
+    "time": "20:00",
+    "title": "THE CAT EMPIRE",
+    "description": null,
+    "url": "https://huxleysneuewelt.de/event/2027-04-27-the-cat-empire",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4508,7 +4196,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-04-28-samy-deluxe-x-dj-desue",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4521,7 +4209,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-05-02-ellice",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Gretchen",
@@ -4534,7 +4222,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3546",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6a3ba8a0aa609_vorlage website.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4547,7 +4235,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-05-08-tom-hengst",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4560,7 +4248,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-05-12-rian",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Gretchen",
@@ -4573,7 +4261,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3647",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6af334d5e9727_270519_Robinson Khoury_Credits-Elisa Ramirez_T4G.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4586,7 +4274,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-05-22-kc-rebell",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4599,7 +4287,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-05-23-milleniumkid",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Gretchen",
@@ -4612,7 +4300,20 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3632",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6ae20a6cec4b7_270526_Sun Atlas_Credit-Tod Jaguar_T4G.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
+  },
+  {
+    "venue": "Gretchen",
+    "venue_slug": "gretchen",
+    "venue_tag": "electronic",
+    "date": "2027-06-01",
+    "time": "19:00",
+    "title": "Landstreicher presents: MANSUR BROWN",
+    "description": null,
+    "url": "https://www.gretchen-club.de/detail.php?id=3654",
+    "image_url": "https://www.gretchen-club.de/bilder_upload/6afd849d6a11b_vorlage website.jpg",
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4625,7 +4326,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-06-17-diiv",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4638,7 +4339,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-06-18-crush-40",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4651,7 +4352,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-06-20-mero",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4664,7 +4365,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-06-28-neurosis",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4677,7 +4378,20 @@
     "url": "https://huxleysneuewelt.de/event/2027-08-13-the-wailers",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
+  },
+  {
+    "venue": "Huxley Neue Welt",
+    "venue_slug": "huxley",
+    "venue_tag": "live",
+    "date": "2027-09-09",
+    "time": "20:00",
+    "title": "Ziggy Alberts",
+    "description": null,
+    "url": "https://huxleysneuewelt.de/event/2027-09-09-ziggy-alberts",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4690,7 +4404,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-09-23-sivert-hoyem",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Gretchen",
@@ -4703,7 +4417,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3494",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4716,7 +4430,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-10-06-jain",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4729,85 +4443,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-10-08-tom-twers",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
-  },
-  {
-    "venue": "B-Flat",
-    "venue_slug": "bflat",
-    "venue_tag": "jazz",
-    "date": "2027-10-11",
-    "time": null,
-    "title": "Julian Costello Quartet /UK",
-    "description": null,
-    "url": "https://b-flat-berlin.de/events/5xxaa8thhyalb2r-ccpst-c4lzr-jdm2x-xcp6k-gm8fb-me6ew-flc42-tz36r-bteff-geh48-2bzt3-883yz",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
-  },
-  {
-    "venue": "B-Flat",
-    "venue_slug": "bflat",
-    "venue_tag": "jazz",
-    "date": "2027-10-13",
-    "time": null,
-    "title": "MY SPANISH HEART – Drei Jahre Flamenco-Jazz in Berlin Special Guest: Nusta (dance)",
-    "description": null,
-    "url": "https://b-flat-berlin.de/events/5xxaa8thhyalb2r-ccpst-c4lzr-jdm2x-xcp6k-gm8fb-me6ew-flc42-tz36r-bteff-geh48-2bzt3-883yz-rxyax",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
-  },
-  {
-    "venue": "B-Flat",
-    "venue_slug": "bflat",
-    "venue_tag": "jazz",
-    "date": "2027-10-14",
-    "time": null,
-    "title": "„ VANDOJAM MEETS ROBIN`S NEST“ / JAMSESSION",
-    "description": null,
-    "url": "https://b-flat-berlin.de/events/lswg3btcxjmsnlt-458yl-a36fa-dgnlm-dpjak-d94fw-l8ery-c4f4h-h437d-z8ap5-4m9xc-kkrtw-le9t8-2jpf2-sbs62-h6437-l2mxe-awdyg-bw5r8-k4gdx-ynbf2-9zswz-h64ej-9lfnk-4dk2t-gl3w7-hfdpp-p9k5f-d5amc-tlmag-sw6gd",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
-  },
-  {
-    "venue": "B-Flat",
-    "venue_slug": "bflat",
-    "venue_tag": "jazz",
-    "date": "2027-10-15",
-    "time": null,
-    "title": "NASSER KILADA - Blue Nile Quartet",
-    "description": null,
-    "url": "https://b-flat-berlin.de/events/5xxaa8thhyalb2r-ccpst-c4lzr-jdm2x-xcp6k-gm8fb-me6ew-flc42-tz36r-bteff-geh48-2bzt3-883yz-rxyax-a7zmk",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
-  },
-  {
-    "venue": "B-Flat",
-    "venue_slug": "bflat",
-    "venue_tag": "jazz",
-    "date": "2027-10-16",
-    "time": null,
-    "title": "LUCIA FODDE QUARTETT – INNER LANDSCAPE",
-    "description": null,
-    "url": "https://b-flat-berlin.de/events/5xxaa8thhyalb2r-ccpst-c4lzr-jdm2x-xcp6k-gm8fb-me6ew-flc42-tz36r-bteff-geh48-2bzt3-883yz-rxyax-a7zmk-tnypb",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
-  },
-  {
-    "venue": "B-Flat",
-    "venue_slug": "bflat",
-    "venue_tag": "jazz",
-    "date": "2027-10-17",
-    "time": null,
-    "title": "Davide Incorvaia Continuum Quartet",
-    "description": null,
-    "url": "https://b-flat-berlin.de/events/5xxaa8thhyalb2r-ccpst-c4lzr-jdm2x-xcp6k-gm8fb-me6ew-flc42-tz36r-bteff-geh48-2bzt3-883yz-rxyax-a7zmk-tnypb-py8ts",
-    "image_url": null,
-    "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "B-Flat",
@@ -4820,7 +4456,7 @@
     "url": "https://b-flat-berlin.de/events/5xxaa8thhyalb2r-ccpst-c4lzr-jdm2x-xcp6k-gm8fb-me6ew-flc42-tz36r-bteff-geh48-2bzt3-883yz-rxyax-a7zmk-tnypb-py8ts-ezypj",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -4833,7 +4469,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-10-19-dame",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "B-Flat",
@@ -4846,7 +4482,7 @@
     "url": "https://b-flat-berlin.de/events/5xxaa8thhyalb2r-ccpst-c4lzr-jdm2x-xcp6k-gm8fb-me6ew-flc42-tz36r-bteff-geh48-2bzt3-883yz-rxyax-a7zmk-tnypb-py8ts-ezypj-5mzps",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "B-Flat",
@@ -4859,7 +4495,7 @@
     "url": "https://b-flat-berlin.de/events/lswg3btcxjmsnlt-458yl-a36fa-dgnlm-dpjak-d94fw-l8ery-c4f4h-h437d-z8ap5-4m9xc-kkrtw-le9t8-2jpf2-sbs62-h6437-l2mxe-awdyg-bw5r8-k4gdx-ynbf2-9zswz-h64ej-9lfnk-4dk2t-gl3w7-hfdpp-p9k5f-d5amc-xl2gb",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "B-Flat",
@@ -4872,7 +4508,7 @@
     "url": "https://b-flat-berlin.de/events/5xxaa8thhyalb2r-ccpst-c4lzr-jdm2x-xcp6k-gm8fb-me6ew-flc42-tz36r-bteff-geh48-2bzt3-883yz-rxyax-a7zmk-tnypb-py8ts-ezypj-5mzps-6k6hp",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "B-Flat",
@@ -4885,7 +4521,7 @@
     "url": "https://b-flat-berlin.de/events/5xxaa8thhyalb2r-ccpst-c4lzr-jdm2x-xcp6k-gm8fb-me6ew-flc42-tz36r-bteff-geh48-2bzt3-883yz-rxyax-a7zmk-tnypb-py8ts-ezypj-5mzps-6k6hp-xh2s6",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "B-Flat",
@@ -4898,7 +4534,7 @@
     "url": "https://b-flat-berlin.de/events/5xxaa8thhyalb2r-ccpst-c4lzr-jdm2x-xcp6k-gm8fb-me6ew-flc42-tz36r-bteff-geh48-2bzt3-883yz-rxyax-a7zmk-tnypb-py8ts-ezypj-5mzps-6k6hp-xh2s6-h6lzr",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "B-Flat",
@@ -4911,7 +4547,7 @@
     "url": "https://b-flat-berlin.de/events/5xxaa8thhyalb2r-ccpst-c4lzr-jdm2x-xcp6k-gm8fb-me6ew-flc42-tz36r-bteff-geh48-2bzt3-883yz-rxyax-a7zmk-tnypb-py8ts-ezypj-5mzps-6k6hp-xh2s6-h6lzr-d5p2y",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "B-Flat",
@@ -4924,7 +4560,7 @@
     "url": "https://b-flat-berlin.de/events/5xxaa8thhyalb2r-ccpst-c4lzr-jdm2x-xcp6k-gm8fb-me6ew-flc42-tz36r-bteff-geh48-2bzt3-883yz-rxyax-a7zmk-tnypb-py8ts-ezypj-5mzps-6k6hp-xh2s6-h6lzr-d5p2y-dlmke",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "B-Flat",
@@ -4937,7 +4573,7 @@
     "url": "https://b-flat-berlin.de/events/lswg3btcxjmsnlt-458yl-a36fa-dgnlm-dpjak-d94fw-l8ery-c4f4h-h437d-z8ap5-4m9xc-kkrtw-le9t8-2jpf2-sbs62-h6437-l2mxe-awdyg-bw5r8-k4gdx-ynbf2-9zswz-h64ej-9lfnk-4dk2t-gl3w7-hfdpp-p9k5f-d5amc-xl2gb-aa4bk",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "B-Flat",
@@ -4950,7 +4586,7 @@
     "url": "https://b-flat-berlin.de/events/5xxaa8thhyalb2r-ccpst-c4lzr-jdm2x-xcp6k-gm8fb-me6ew-flc42-tz36r-bteff-geh48-2bzt3-883yz-rxyax-a7zmk-tnypb-py8ts-ezypj-5mzps-6k6hp-xh2s6-h6lzr-d5p2y-dlmke-a4rt2",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "B-Flat",
@@ -4963,7 +4599,7 @@
     "url": "https://b-flat-berlin.de/events/5xxaa8thhyalb2r-ccpst-c4lzr-jdm2x-xcp6k-gm8fb-me6ew-flc42-tz36r-bteff-geh48-2bzt3-883yz-rxyax-a7zmk-tnypb-py8ts-ezypj-5mzps-6k6hp-xh2s6-h6lzr-d5p2y-dlmke-a4rt2-ss3p5",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "B-Flat",
@@ -4976,7 +4612,7 @@
     "url": "https://b-flat-berlin.de/events/5xxaa8thhyalb2r-ccpst-c4lzr-jdm2x-xcp6k-gm8fb-me6ew-flc42-tz36r-bteff-geh48-2bzt3-883yz-rxyax-a7zmk-tnypb-py8ts-ezypj-5mzps-6k6hp-xh2s6-h6lzr-d5p2y-dlmke-a4rt2-ss3p5-j74lr",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "B-Flat",
@@ -4989,7 +4625,7 @@
     "url": "https://b-flat-berlin.de/events/5xxaa8thhyalb2r-ccpst-c4lzr-jdm2x-xcp6k-gm8fb-me6ew-flc42-tz36r-bteff-geh48-2bzt3-883yz-rxyax-a7zmk-tnypb-py8ts-ezypj-5mzps-6k6hp-xh2s6-h6lzr-d5p2y-dlmke-a4rt2-ss3p5-j74lr-5cl5s",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "B-Flat",
@@ -5002,7 +4638,7 @@
     "url": "https://b-flat-berlin.de/events/5xxaa8thhyalb2r-ccpst-c4lzr-jdm2x-xcp6k-gm8fb-me6ew-flc42-tz36r-bteff-geh48-2bzt3-883yz-rxyax-a7zmk-tnypb-py8ts-ezypj-5mzps-6k6hp-xh2s6-h6lzr-d5p2y-dlmke-a4rt2-ss3p5-j74lr-5cl5s-njbke",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "B-Flat",
@@ -5015,7 +4651,7 @@
     "url": "https://b-flat-berlin.de/events/fm8nhbrs2fm45tx",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "B-Flat",
@@ -5028,7 +4664,7 @@
     "url": "https://b-flat-berlin.de/events/5xxaa8thhyalb2r-ccpst-c4lzr-jdm2x-xcp6k-gm8fb-me6ew-flc42-tz36r-bteff-geh48-2bzt3-883yz-rxyax-a7zmk-tnypb-py8ts-ezypj-5mzps-6k6hp-xh2s6-h6lzr-d5p2y-dlmke-a4rt2-ss3p5-j74lr-5cl5s-njbke-w8gj2",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "B-Flat",
@@ -5041,7 +4677,7 @@
     "url": "https://b-flat-berlin.de/events/5xxaa8thhyalb2r-ccpst-c4lzr-jdm2x-xcp6k-gm8fb-me6ew-flc42-tz36r-bteff-geh48-2bzt3-883yz-rxyax-a7zmk-tnypb-py8ts-ezypj-5mzps-6k6hp-xh2s6-h6lzr-d5p2y-dlmke-a4rt2-ss3p5-j74lr-5cl5s-njbke-w8gj2-cllrh",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "B-Flat",
@@ -5054,7 +4690,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "B-Flat",
@@ -5067,7 +4703,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "B-Flat",
@@ -5080,7 +4716,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "Gretchen",
@@ -5093,20 +4729,7 @@
     "url": "https://www.gretchen-club.de/detail.php?id=3620",
     "image_url": "https://www.gretchen-club.de/bilder_upload/6ad1e33ee6b1a_271111_Conic Rose_Credits-mimi vogler_1080x1080_T4G.jpg",
     "price": null,
-    "scraped_at": "2026-11-15T14:24:27.157702+00:00"
-  },
-  {
-    "venue": "Sowieso",
-    "venue_slug": "sowieso",
-    "venue_tag": "jazz",
-    "date": "2027-11-11",
-    "time": "20:30",
-    "title": "Schlippenbach/Narvesen Duo&nbsp;",
-    "description": null,
-    "url": "https://www.sowiesoberlin.com/",
-    "image_url": null,
-    "price": "Donation",
-    "scraped_at": "2026-11-15T14:24:26.299516+00:00"
+    "scraped_at": "2026-11-22T14:57:28.921684+00:00"
   },
   {
     "venue": "B-Flat",
@@ -5119,7 +4742,7 @@
     "url": "https://b-flat-berlin.de/events/fm8nhbrs2fm45tx-zxf8x",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -5132,7 +4755,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-11-12-vicky",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "B-Flat",
@@ -5145,7 +4768,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -5158,20 +4781,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-11-13-schiller",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
-  },
-  {
-    "venue": "Sowieso",
-    "venue_slug": "sowieso",
-    "venue_tag": "jazz",
-    "date": "2027-11-13",
-    "time": "20:30",
-    "title": "Die Enttäuschung &nbsp;",
-    "description": null,
-    "url": "https://www.sowiesoberlin.com/",
-    "image_url": null,
-    "price": "Donation",
-    "scraped_at": "2026-11-15T14:24:26.299516+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "B-Flat",
@@ -5184,20 +4794,7 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-gj4x8",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
-  },
-  {
-    "venue": "Sowieso",
-    "venue_slug": "sowieso",
-    "venue_tag": "jazz",
-    "date": "2027-11-14",
-    "time": "20:30",
-    "title": "Echoes of Evolution &nbsp;",
-    "description": null,
-    "url": "https://www.sowiesoberlin.com/",
-    "image_url": null,
-    "price": "Donation",
-    "scraped_at": "2026-11-15T14:24:26.299516+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "B-Flat",
@@ -5210,7 +4807,124 @@
     "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.402434+00:00"
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
+  },
+  {
+    "venue": "B-Flat",
+    "venue_slug": "bflat",
+    "venue_tag": "jazz",
+    "date": "2027-11-15",
+    "time": null,
+    "title": "June Yun & Arseny Rykov: Raw Sketches (of a Musician’s Mind)",
+    "description": null,
+    "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
+  },
+  {
+    "venue": "B-Flat",
+    "venue_slug": "bflat",
+    "venue_tag": "jazz",
+    "date": "2027-11-17",
+    "time": null,
+    "title": "open excess: feat Anna Reizbikh & Peter Ehwald",
+    "description": null,
+    "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
+  },
+  {
+    "venue": "Sowieso",
+    "venue_slug": "sowieso",
+    "venue_tag": "jazz",
+    "date": "2027-11-18",
+    "time": "20:30",
+    "title": "Maccabee–Marino–Walker&nbsp;",
+    "description": null,
+    "url": "https://www.sowiesoberlin.com/",
+    "image_url": null,
+    "price": "Donation",
+    "scraped_at": "2026-11-22T14:57:28.064248+00:00"
+  },
+  {
+    "venue": "B-Flat",
+    "venue_slug": "bflat",
+    "venue_tag": "jazz",
+    "date": "2027-11-18",
+    "time": null,
+    "title": "Robins Nest - Jamsession",
+    "description": null,
+    "url": "https://b-flat-berlin.de/events/fm8nhbrs2fm45tx-zxf8x-rr9nj",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
+  },
+  {
+    "venue": "B-Flat",
+    "venue_slug": "bflat",
+    "venue_tag": "jazz",
+    "date": "2027-11-19",
+    "time": null,
+    "title": "The Ari Erev Group",
+    "description": null,
+    "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
+  },
+  {
+    "venue": "Sowieso",
+    "venue_slug": "sowieso",
+    "venue_tag": "jazz",
+    "date": "2027-11-20",
+    "time": "20:30",
+    "title": "Fare &nbsp;",
+    "description": null,
+    "url": "https://www.sowiesoberlin.com/",
+    "image_url": null,
+    "price": "Donation",
+    "scraped_at": "2026-11-22T14:57:28.064248+00:00"
+  },
+  {
+    "venue": "B-Flat",
+    "venue_slug": "bflat",
+    "venue_tag": "jazz",
+    "date": "2027-11-20",
+    "time": null,
+    "title": "SUPERSALAD",
+    "description": null,
+    "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
+  },
+  {
+    "venue": "Sowieso",
+    "venue_slug": "sowieso",
+    "venue_tag": "jazz",
+    "date": "2027-11-21",
+    "time": "20:30",
+    "title": "Ruiqi Wang",
+    "description": null,
+    "url": "https://www.sowiesoberlin.com/",
+    "image_url": null,
+    "price": "Donation",
+    "scraped_at": "2026-11-22T14:57:28.064248+00:00"
+  },
+  {
+    "venue": "B-Flat",
+    "venue_slug": "bflat",
+    "venue_tag": "jazz",
+    "date": "2027-11-21",
+    "time": null,
+    "title": "Tempo Havanna",
+    "description": null,
+    "url": "https://b-flat-berlin.de/events/ne35ay77g83mlx6-8bg3d-4n42l-kxswh-sdd4h-94ksb-dzstr-3cytd-td6mz-mz8yy",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.102284+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -5223,7 +4937,20 @@
     "url": "https://huxleysneuewelt.de/event/2027-11-24-hang-massive",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
+  },
+  {
+    "venue": "Huxley Neue Welt",
+    "venue_slug": "huxley",
+    "venue_tag": "live",
+    "date": "2027-12-04",
+    "time": "20:00",
+    "title": "TEUTEREKORDZ",
+    "description": null,
+    "url": "https://huxleysneuewelt.de/event/2027-12-04-teuterekordz",
+    "image_url": null,
+    "price": null,
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -5236,7 +4963,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-12-07-arnd-zeigler",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -5249,7 +4976,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-12-10-juli",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -5262,7 +4989,7 @@
     "url": "https://huxleysneuewelt.de/event/2027-12-19-genetikk",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -5275,7 +5002,7 @@
     "url": "https://huxleysneuewelt.de/event/2028-04-08-agatha-is-dead",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   },
   {
     "venue": "Huxley Neue Welt",
@@ -5288,6 +5015,6 @@
     "url": "https://huxleysneuewelt.de/event/2028-05-19-julian-sommer",
     "image_url": null,
     "price": null,
-    "scraped_at": "2026-11-15T14:24:26.898962+00:00"
+    "scraped_at": "2026-11-22T14:57:28.744663+00:00"
   }
 ]
